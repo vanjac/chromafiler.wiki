@@ -1,0 +1,27 @@
+chromabrowse opens to your Desktop by default. Select any folder in a chromabrowse window to display its contents in a new window to the right.
+
+![image](https://user-images.githubusercontent.com/8228102/169676411-a8f136cd-9cea-4e91-811b-f02c1be55a8f.png)
+
+Selecting a different folder will replace this window. You can continue selecting items to build a chain of windows expanding to the right.
+
+![image](https://user-images.githubusercontent.com/8228102/169676491-aa43b0b1-1a0a-48ae-aa62-f28ccf35fe23.png)
+
+chromabrowse also supports keyboard navigation. Use the up/down arrows to select items in the current window, and Tab/Shift-Tab to navigate between windows.
+
+If you drag the left-most window, all windows to the right will stay attached. You can also resize any window, and the other windows will remain glued to its edge.
+
+![image](https://user-images.githubusercontent.com/8228102/169676568-f71b6b1a-e9a5-4ffc-84b4-a4baf67ea55d.png)
+
+Drag the right-most window to separate it from its parent. This ensures that the window will stay open and can be moved around independently.
+
+![image](https://user-images.githubusercontent.com/8228102/169676691-457d670d-431f-4bd5-a38e-28c2e1cd26e5.png)
+
+When you detach a window from its parent, it gains a left-arrow icon in its corner. Clicking this (or pressing Shift-Tab) will open the containing folder to the left.
+
+![image](https://user-images.githubusercontent.com/8228102/169676726-1442abea-0665-4cdd-97b6-3254907a0849.png)
+
+Every chromabrowse window contains an embedded instance of File Explorer. This means it supports most the same keyboard shortcuts and actions: you can right-click, drag-and-drop, and cut-and-paste files just as in File Explorer. You can also right-click the window background to access different view modes such as Large Icons or Details.
+
+![image](https://user-images.githubusercontent.com/8228102/169676813-db5b322e-0e36-4ce1-8be2-8c73bc5220bc.png)
+
+Just as with other Windows programs, you can middle-click or shift-click the chromabrowse icon in the taskbar to launch a new instance of the program, opening a new Desktop window.
