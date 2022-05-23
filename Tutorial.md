@@ -6,6 +6,10 @@ Selecting a different folder will replace this window. You can continue selectin
 
 ![image](https://user-images.githubusercontent.com/8228102/169676491-aa43b0b1-1a0a-48ae-aa62-f28ccf35fe23.png)
 
+Select an image or other file to preview its contents.
+
+![image](https://user-images.githubusercontent.com/8228102/169916687-543af6a0-bc6d-463d-83ae-c12c45826fcf.png)
+
 chromabrowse also supports keyboard navigation. Use the up/down arrows to select items in the current window, and Tab/Shift-Tab to navigate between windows.
 
 If you drag the left-most window, all windows to the right will stay attached. You can also resize any window, and the other windows will remain glued to its edge.
