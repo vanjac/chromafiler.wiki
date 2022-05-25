@@ -24,7 +24,7 @@ When you detach a window from its parent, it gains a left-arrow icon in its corn
 
 ![image](https://user-images.githubusercontent.com/8228102/169676726-1442abea-0665-4cdd-97b6-3254907a0849.png)
 
-Every chromabrowse window contains an embedded instance of File Explorer. This means it supports most the same keyboard shortcuts and actions: you can right-click, drag-and-drop, and cut-and-paste files just as in File Explorer. You can also right-click the window background to access different view modes such as Large Icons or Details.
+Every chromabrowse window contains an embedded instance of File Explorer. This means it supports most the same [[keyboard shortcuts]] and actions: you can right-click, drag-and-drop, and cut-and-paste files just as in File Explorer. You can also right-click the window background to access different view modes such as Large Icons or Details.
 
 ![image](https://user-images.githubusercontent.com/8228102/169676813-db5b322e-0e36-4ce1-8be2-8c73bc5220bc.png)
 
