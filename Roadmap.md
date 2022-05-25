@@ -6,3 +6,4 @@ Future projects:
 - Proxy icons (like MacOS)
   - Support drag-and-drop, right-click context menus, double clicking, and tooltips
 - Shell integration (eg. context menu shortcuts)
+- Built in Notepad-like text editor
