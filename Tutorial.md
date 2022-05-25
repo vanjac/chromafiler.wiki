@@ -16,7 +16,7 @@ If you drag the left-most window, all windows to the right will stay attached. Y
 
 ![image](https://user-images.githubusercontent.com/8228102/169676568-f71b6b1a-e9a5-4ffc-84b4-a4baf67ea55d.png)
 
-Drag the right-most window to separate it from its parent. This ensures that the window will stay open and can be moved around independently.
+Drag any other window to separate it from its parent. This splits the chain in two, allowing you to hold your place while you navigate around the filesystem.
 
 ![image](https://user-images.githubusercontent.com/8228102/169676691-457d670d-431f-4bd5-a38e-28c2e1cd26e5.png)
 
