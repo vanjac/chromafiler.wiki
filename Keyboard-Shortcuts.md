@@ -1,0 +1,39 @@
+- `Tab` or `Alt`+`Down`: Focus next window
+- `Shift`+`Tab` or `Alt`+`Up`: Focus previous window or open parent folder
+- `Ctrl`+`W`: Close window
+
+## File Explorer shortcuts
+
+The following File Explorer shortcuts are also supported in chromabrowse folder windows:
+
+#### General
+- `Ctrl`+`Z`/`Y`: Undo/Redo
+- `F5` or `Ctrl`+`R`: Refresh
+
+#### Selection
+- Up/Down/Left/Right/`PgUp`/`PgDn`/`Home`/`End`: Move selection
+  - +`Shift`: Select multiple
+  - +`Ctrl`: Move focus outline without changing selection
+  - `Space`: Select focused item
+- `Ctrl`+`A`: Select all
+
+#### Actions
+- `Ctrl`+`X`/`C`/`V`: Cut/Copy/Paste
+  - `Esc`: Cancel cut
+- `Enter`: Open
+- `F2`: Rename
+- `Delete` or `Ctrl`+`D`: Delete
+- `Shift`+`Delete`: Permenantly delete
+- `Alt`+`Enter`: Properties
+- `Shift`+`F10` or Menu key: Open context menu
+
+#### View
+- `Ctrl`+`Shift`+`1`/`2`/`3`/`4`: Icons (from extra large to small)
+- `Ctrl`+`Shift`+`5`: List
+- `Ctrl`+`Shift`+`6`: Details
+- `Ctrl`+`Shift`+`7`: Tiles
+- `Ctrl`+`Shift`+`8`: Content
+- `Ctrl` + Mouse Wheel: Zoom icons
+- `F6`: Focus column header in details view
+- `Shift`+`F6`: Focus files in details view
+- `Ctrl`+`Numpad +`: Resize details columns to fit content
