@@ -1,3 +1,5 @@
+See [[Installation]] for information on setting up chromabrowse.
+
 chromabrowse opens to your Desktop by default. Select any folder in a chromabrowse window to display its contents in a new window to the right.
 
 ![image](https://user-images.githubusercontent.com/8228102/169676411-a8f136cd-9cea-4e91-811b-f02c1be55a8f.png)
