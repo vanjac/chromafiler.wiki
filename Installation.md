@@ -6,7 +6,7 @@ chromabrowse currently requires Windows 10 or 11 (64-bit only).
 
 chromabrowse functionality can be expanded by installing other programs that come with "preview handlers" -- these are extensions included with some software that allow displaying extra content in the Preview Pane in File Explorer.
 
-Using the [Preview Handler Association Editor](https://docs.microsoft.com/en-us/archive/blogs/toub/preview-handler-association-editor) ([archived download](https://web.archive.org/web/20190126083948/https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Components.PostAttachments/00/01/28/65/88/PreviewHandlerEditor.zip)), you can view installed preview handlers and modify them to support other file types. For example, you can extend the built-in Windows TXT Previewer to show other file types.
+Using the [Preview Handler Association Editor](https://docs.microsoft.com/en-us/archive/blogs/toub/preview-handler-association-editor) ([archived download](https://web.archive.org/web/20190126083948/https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Components.PostAttachments/00/01/28/65/88/PreviewHandlerEditor.zip)), you can view installed preview handlers and modify them to support other file types. For example, you can extend the built-in Windows TXT Previewer to view other types of text files.
 
 Examples:
 
