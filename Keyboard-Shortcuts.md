@@ -1,6 +1,7 @@
 - `Tab` or `Alt`+`Down`: Focus next window
 - `Shift`+`Tab` or `Alt`+`Up`: Focus previous window or open parent folder
 - `Ctrl`+`W`: Close window
+- `F1`: Open the [[wiki|Home]] in a web browser
 
 ## File Explorer shortcuts
 
