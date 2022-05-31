@@ -1,4 +1,4 @@
-chromabrowse can be downloaded as either an installer or a standalone executable. The installer is recommended, it can automatically create a start menu entry and extra features like context menu shortcuts.
+You can download the latest build on the [Releases](https://github.com/vanjac/chromabrowse/releases) page. chromabrowse can be downloaded as either an installer or a standalone executable. The installer is recommended, it can automatically create a start menu entry and extra features like context menu shortcuts.
 
 chromabrowse currently requires Windows 10 or 11 (64-bit only).
 
