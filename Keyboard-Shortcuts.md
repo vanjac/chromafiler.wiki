@@ -1,6 +1,7 @@
 - `Tab` or `Alt`+`Down`: Focus next window
 - `Shift`+`Tab` or `Alt`+`Up`: Focus previous window or open parent folder
 - `Ctrl`+`W`: Close window
+- `F5` or `Ctrl`+`R`: Refresh
 - `F1`: Open the [[wiki|Home]] in a web browser
 
 ## File Explorer shortcuts
@@ -9,7 +10,6 @@ The following File Explorer shortcuts are also supported in chromabrowse folder 
 
 #### General
 - `Ctrl`+`Z`/`Y`: Undo/Redo
-- `F5` or `Ctrl`+`R`: Refresh
 
 #### Selection
 - Up/Down/Left/Right/`PgUp`/`PgDn`/`Home`/`End`: Move selection
