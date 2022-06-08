@@ -11,6 +11,7 @@ The following File Explorer shortcuts are also supported in chromabrowse folder 
 
 #### General
 - `Ctrl`+`Z`/`Y`: Undo/Redo
+- `Ctrl`+`Shift`+`N`: New folder
 
 #### Selection
 - Up/Down/Left/Right/`PgUp`/`PgDn`/`Home`/`End`: Move selection
