@@ -13,7 +13,7 @@ The icons in the header of each window serve more than just decorative purpose. 
   ![A file name being edited in the header of a chromabrowse window](https://user-images.githubusercontent.com/8228102/173205390-d31c574f-4eca-413a-911d-dd8cb71206d7.png)
 
 - **Click and drag** the proxy icon to move the file to another location. Hold **Ctrl** to copy or **Alt** to make a link. **_(note: currently not implemented)_**
-- For folders or executables, you can **click and drag** another file on top of the proxy icon to drop it in the folder or open it in the application.
+- For folders or executables, you can **click and drag** another file on top of the proxy icon to drop it in the folder or open it in the application. **_(note: currently not implemented)_**
 - **Hold alt and double-click** the proxy icon to display the file properties
 
   ![A Windows properties sheet displaying in front of a chromabrowse window](https://user-images.githubusercontent.com/8228102/173205539-c142f6e4-be09-4380-91fd-152b28cb2c7b.png)
