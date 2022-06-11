@@ -37,3 +37,9 @@ Also like File Explorer, you can right-click the taskbar icon to show folders yo
 ![image](https://user-images.githubusercontent.com/8228102/170045333-f93e6309-5630-4fed-92ed-aadfb0b787f1.png)
 
 Customize this list by right clicking any folder and choosing "Pin to Quick access".
+
+## Advanced features
+
+The icons in the headers of chromabrowse windows provide shortcuts for manipulating files. For example, you can double-click the icon to open the file or folder in its default application. For more information see [[Proxy Icon]].
+
+![image](https://user-images.githubusercontent.com/8228102/173205828-7b7297ad-474e-44aa-91bb-deee08d029d4.png)
