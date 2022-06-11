@@ -1,5 +1,7 @@
 The icons in the header of each window serve more than just decorative purpose. They can be manipulated just like any file in a folder window, allowing you to move, rename, and delete files in-place. This is a concept borrowed from MacOS -- [the icon is a proxy for the file, not the file itself](https://arstechnica.com/gadgets/2003/04/finder/5/#copland).
 
+![The header of a chromabrowse window](https://user-images.githubusercontent.com/8228102/173205828-7b7297ad-474e-44aa-91bb-deee08d029d4.png)
+
 ## Actions on proxy icons
 
 - **Double-click** the proxy icon to open the file with the default application.
