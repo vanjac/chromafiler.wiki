@@ -4,12 +4,12 @@ chromabrowse currently requires Windows 8, 10, or 11 (64-bit only).
 
 ## Installation options
 
-![Screenshot of the "Choose Components" screen of the installer](https://user-images.githubusercontent.com/8228102/173205665-c2ca2dc0-9ec4-4627-98e9-cbd1dbb0e3fd.png)
+![The "Choose Components" screen of the installer](https://user-images.githubusercontent.com/8228102/173205665-c2ca2dc0-9ec4-4627-98e9-cbd1dbb0e3fd.png)
 
 - **Start Menu Shortcut:** Add a shortcut to the start menu to launch chromabrowse.
 - **Add to folder context menu:** With this option checked, when you right click a folder in Windows File Explorer you will see an option to "Open in chromabrowse"
 
-  ![Screenshot of a folder context menu including the "Open in chromabrowse" option](https://user-images.githubusercontent.com/8228102/173205715-21cb8330-b39a-4617-ba77-7143a9e55174.png)
+  ![A folder context menu including the "Open in chromabrowse" option](https://user-images.githubusercontent.com/8228102/173205715-21cb8330-b39a-4617-ba77-7143a9e55174.png)
 - **Make default file browser:** With this option checked, chromabrowse will open all folders by default -- if you double-click a folder on your desktop, it will open in chromabrowse instead of File Explorer. Since this option replaces built-in Windows functionality it is considered experimental and potentially dangerous, so use at your own risk.
 
 ## Preview handlers
