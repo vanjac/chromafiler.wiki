@@ -1,9 +1,12 @@
 - `Tab` or `Alt`+`Down`: Focus next window
 - `Shift`+`Tab` or `Alt`+`Up`: Focus previous window or open parent folder
 - `Ctrl`+`W`: Close window
-- `F10`: Open [[proxy icon]] menu
 - `F5` or `Ctrl`+`R`: Refresh
 - `F1`: Open the [[wiki|Home]] in a web browser
+
+#### [[Proxy Icon]]:
+- `F10`: Open context menu
+- `Shift`+`F2`: Rename
 
 ## File Explorer shortcuts
 
