@@ -29,4 +29,4 @@ These settings apply to the [[Tray]] window.
 - **Open tray:** Click this to open a new tray window, using the currently selected folder path
 - **Tray folder:** The folder displayed in the tray. Similar to the [[Starting folder|Settings#General]] setting you can choose from a set of special folders in the drop down, or browse for your own.
 - **Tray direction:** Which side of the tray should windows appear when an item is selected
-- **Reset tray position:** Reset the tray to the primary monitor. Applies the next time the tray is open.
+- **Reset tray position:** Reset the tray to the primary monitor. Applies the next time the tray is opened.
