@@ -32,11 +32,7 @@ Every chromabrowse window contains an embedded instance of Windows File Explorer
 
 Just as with other Windows programs, you can middle-click or shift-click the chromabrowse icon in the taskbar to launch a new instance of the program, opening a new Desktop window.
 
-Also like File Explorer, you can right-click the taskbar icon to show folders you have pinned to Quick Access.
-
-![A chromabrowse "jump list" displaying folders that have been pinned to Quick Access](https://user-images.githubusercontent.com/8228102/170045333-f93e6309-5630-4fed-92ed-aadfb0b787f1.png)
-
-Customize this list by right clicking any folder and choosing "Pin to Quick access".
+Another way to launch chromabrowse is using the [[tray]].
 
 ## Advanced features
 
