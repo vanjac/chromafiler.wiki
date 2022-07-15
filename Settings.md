@@ -26,7 +26,7 @@ These settings apply to the [[Tray]] window.
 ![image](https://user-images.githubusercontent.com/8228102/179178523-01f77978-2ed1-425f-b745-918bd1a6a772.png)
 
 - **Open tray on startup:** Open the tray when you log in (it may take some time).
-- **Open tray:** Click this to open the tray window, using the currently selected folder path
+- **Open tray:** Click this to open a new tray window, using the currently selected folder path
 - **Tray folder:** The folder displayed in the tray. Similar to the [[Starting folder|Settings#General]] setting you can choose from a set of special folders in the drop down, or browse for your own.
 - **Tray direction:** Which side of the tray should windows appear when an item is selected
 - **Reset tray position:** Reset the tray to the primary monitor. Applies the next time the tray is open.
