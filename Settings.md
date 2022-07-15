@@ -16,6 +16,7 @@ The Settings dialog can be accessed by right-clicking the blank area of the titl
 - **File Explorer options:** Open the File Explorer Options control panel. Some of these options also affect chromabrowse windows, for example:
   - *Always show icons, never thumbnails*
   - *Decrease space between items* (Windows 11)
+  - *Show hidden files, folders, and drives*
   - *Hide extensions for known file types*
   - *Use check boxes to select items*
 
