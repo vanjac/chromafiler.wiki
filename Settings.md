@@ -2,7 +2,7 @@ The Settings dialog can be accessed by right-clicking the blank area of the titl
 
 ## General
 
-![image](https://user-images.githubusercontent.com/8228102/179175633-f6825df2-22d6-4c13-9bfc-0fb9fae8ec38.png)
+![The "general" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/179175633-f6825df2-22d6-4c13-9bfc-0fb9fae8ec38.png)
 
 - **Starting folder:** The folder that first appears when launching chromabrowse. You can select any folder with a file browser or choose one of the [special folders](https://en.wikipedia.org/wiki/Special_folder) in the dropdown, which have special syntax:
   - `shell:Desktop`: Desktop folder
@@ -23,7 +23,7 @@ The Settings dialog can be accessed by right-clicking the blank area of the titl
 
 These settings apply to the [[Tray]] window.
 
-![image](https://user-images.githubusercontent.com/8228102/179178523-01f77978-2ed1-425f-b745-918bd1a6a772.png)
+![The "tray" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/179178523-01f77978-2ed1-425f-b745-918bd1a6a772.png)
 
 - **Open tray on startup:** Open the tray when you log in (it may take some time).
 - **Open tray:** Click this to open a new tray window, using the currently selected folder path
