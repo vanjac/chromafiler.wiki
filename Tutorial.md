@@ -12,7 +12,7 @@ Select a file to preview its contents. chromabrowse can preview images, text fil
 
 ![An image being previewed in a chromabrowse window](https://user-images.githubusercontent.com/8228102/169916687-543af6a0-bc6d-463d-83ae-c12c45826fcf.png)
 
-chromabrowse also supports keyboard navigation. Use the up/down arrows to select items in the current window, and Tab/Shift-Tab to navigate between windows.
+chromabrowse also supports [[keyboard navigation|Keyboard shortcuts]]. Use the up/down arrows to select items in the current window, and Tab/Shift-Tab to navigate between windows.
 
 If you drag the left-most window, all windows to the right will stay attached. You can also resize any window, and the other windows will remain glued to its edge.
 
@@ -34,8 +34,7 @@ Just as with other Windows programs, you can middle-click or shift-click the chr
 
 Another way to launch chromabrowse is using the [[tray]].
 
-## Advanced features
+## More information
 
-The icons in the headers of chromabrowse windows provide shortcuts for manipulating files. For example, you can double-click the icon to open the file or folder in its default application. For more information see [[Proxy Icon]].
-
-![The header of a chromabrowse window](https://user-images.githubusercontent.com/8228102/173205828-7b7297ad-474e-44aa-91bb-deee08d029d4.png)
+- [[Parts of a window]]
+- [[Proxy Icon]]
