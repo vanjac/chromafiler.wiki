@@ -1,8 +1,11 @@
-The Settings dialog can be accessed by right-clicking the blank area of the title bar of any window and choosing "Settings", or by pressing `Ctrl`+`,`.
+The Settings dialog can be opened in three ways:
+- Clicking the Settings <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e713.png" width="16px" height="16px"> icon in the toolbar (if it's visible)
+- Right-clicking the blank area of the title bar of any window and choosing "Settings"
+- Pressing `Ctrl`+`,`
 
 ## General
 
-![The "general" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/179175633-f6825df2-22d6-4c13-9bfc-0fb9fae8ec38.png)
+![The "general" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/181110331-256ca357-dc37-4e76-9f98-59b16332e5a0.png)
 
 - **Starting folder:** The folder that first appears when launching chromabrowse. You can select any folder with a file browser or choose one of the [special folders](https://en.wikipedia.org/wiki/Special_folder) in the dropdown, which have special syntax:
   - `shell:Desktop`: Desktop folder
@@ -11,6 +14,8 @@ The Settings dialog can be accessed by right-clicking the blank area of the titl
   - `shell:Recent`: Recent Items
   - `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}`: Quick access (Windows 10+)
 - **Default window sizes:** The default window dimensions for folders and files, given as *width x height* in pixels. If you resize a particular folder window, it will remember its size and will not be affected by this setting.
+- **Show info text:** Enable the [[info text|Parts of a window]] at the top of the window
+- **Show toolbar:** Enable the [[toolbar buttons|Parts of a window]] at the top of the window
 - **Use Preview Handlers:** Use installed [[Preview Handler|Installation#preview-handlers]] extensions to display previews for files (eg. PDFs)
 - **Enable text editor:** Enable the (unfinished and currently non-functional) built-in text editor.
 - **File Explorer options:** Open the File Explorer Options control panel. Some of these options also affect chromabrowse windows, for example:
