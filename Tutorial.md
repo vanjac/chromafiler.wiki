@@ -20,11 +20,11 @@ If you drag the left-most window, all windows to the right will stay attached. Y
 
 Drag any other window to separate it from its parent. This splits the chain in two, allowing you to hold your place while you navigate around the filesystem.
 
-![A chromabrowse window chain that has been detached from its parent](https://user-images.githubusercontent.com/8228102/181128491-f3ad3251-0c53-481a-a3f6-2be9b2835305.png)
+![Animation showing a window chain being detached from its parent](https://user-images.githubusercontent.com/8228102/181131731-17dd22c4-b0c4-451b-88fd-bb9941787639.gif)
 
 When you detach a window from its parent, it gains a left-arrow icon in its corner. Clicking this (or pressing Shift-Tab) will open the containing folder to the left.
 
-![Two attached chromabrowse windows; the leftmost one has an arrow button in the corner](https://user-images.githubusercontent.com/8228102/181128710-789d130c-499f-416f-8c57-81c0b30c0afc.png)
+![Animation of building a chain to the left by clicking the parent buttons](https://user-images.githubusercontent.com/8228102/181132185-35c9146d-bae7-46d2-bd3b-75b985d4f4c4.gif)
 
 Every chromabrowse window contains an embedded instance of Windows File Explorer. This means it supports most the same [[keyboard shortcuts]] and actions: you can right-click, drag-and-drop, and cut-and-paste files just as in File Explorer.
 
