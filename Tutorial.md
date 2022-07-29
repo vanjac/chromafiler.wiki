@@ -18,7 +18,7 @@ If you drag the left-most window, all windows to the right will stay attached. Y
 
 ![Resizing chromafile windows](https://user-images.githubusercontent.com/8228102/181135863-1f3ab979-9287-4200-b48d-a561bbc500a6.gif)
 
-Drag any other window to separate it from its parent. This splits the chain in two, allowing you to hold your place while you navigate around the filesystem.
+Drag any other window to separate it from its parent (or press Ctrl+/). This splits the chain in two, allowing you to hold your place while you navigate around the filesystem.
 
 ![A window chain being detached from its parent](https://user-images.githubusercontent.com/8228102/181131731-17dd22c4-b0c4-451b-88fd-bb9941787639.gif)
 
