@@ -6,6 +6,4 @@ The tray can be enabled in [[Settings|Settings#tray]]. By default it is set to d
 
 Currently the tray must be manually positioned where you want it. Drag the box in the upper-left corner to move the tray, and drag the bottom-right corner to resize. If you've moved your taskbar to another side of the screen (prior to Windows 11), you may want to change the tray direction in Settings.
 
-To close the tray, right click the upper-left corner and choose Close.
-
 If the tray ever disappears behind the taskbar, it should reappear when you focus any other window. This is a [bug](https://github.com/vanjac/chromafile/issues/98).
