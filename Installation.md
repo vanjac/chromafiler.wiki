@@ -1,4 +1,4 @@
-You can download the latest build on the [Releases](https://github.com/vanjac/chromabrowse/releases) page. chromafile can be downloaded as either an *installer* or a *standalone executable*. The installer is recommended, it can automatically create a Start Menu entry and extra features like context menu shortcuts. The standalone is only required if you don't have Administrator privileges on your account.
+You can download the latest build on the [Releases](https://github.com/vanjac/chromafile/releases) page. chromafile can be downloaded as either an *installer* or a *standalone executable*. The installer is recommended, it can automatically create a Start Menu entry and extra features like context menu shortcuts. The standalone is only required if you don't have Administrator privileges on your account.
 
 chromafile currently requires Windows 8, 10, or 11 (64-bit only).
 
