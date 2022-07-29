@@ -5,7 +5,7 @@ The Settings dialog can be opened in three ways:
 
 ## General
 
-![The "general" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/181110331-256ca357-dc37-4e76-9f98-59b16332e5a0.png)
+![The "general" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/181693698-396dc76b-a7ed-486f-acaf-17823d53d174.png)
 
 - **Starting folder:** The folder that appears when first launching chromafile, or when you middle-click / shift-click the taskbar icon. You can select any folder with a file browser or choose one of the [special folders](https://en.wikipedia.org/wiki/Special_folder) in the dropdown, which have special syntax:
   - `shell:Desktop`: Desktop folder
@@ -17,7 +17,7 @@ The Settings dialog can be opened in three ways:
 - **Show info text:** Enable the [[info text|Parts of a window]] at the top of the window
 - **Show toolbar:** Enable the [[toolbar buttons|Parts of a window]] at the top of the window
 - **Use Preview Handlers:** Use installed [[Preview Handler|Installation#preview-handlers]] extensions to display previews for files (eg. PDFs)
-- **Enable text editor:** Enable the (unfinished and currently non-functional) built-in text editor.
+- **Enable text preview:** Enable an alternative preview window for some text files. This will override any installed preview handlers.
 - **File Explorer options:** Open the File Explorer Options control panel. Some of these options also affect chromafile windows, for example:
   - *Always show icons, never thumbnails*
   - *Decrease space between items* (Windows 11)
@@ -29,10 +29,10 @@ The Settings dialog can be opened in three ways:
 
 These settings apply to the [[Tray]] window.
 
-![The "tray" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/179178523-01f77978-2ed1-425f-b745-918bd1a6a772.png)
+![The "tray" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/181693781-d027442f-c2b9-4718-974a-c8523b76b992.png)
 
-- **Open tray on startup:** Open the tray when you log in (it may take some time).
-- **Open tray:** Click this to open a new tray window, using the currently selected folder path
+- **Show tray:** Check this to open the tray, using the currently selected folder path
+- **Open tray on startup:** Open the tray when you log in (it may take some time)
 - **Tray folder:** The folder displayed in the tray. Similar to the [[Starting folder|Settings#General]] setting you can choose from a set of special folders in the dropdown, or browse for your own.
 - **Tray direction:** Which side of the tray should windows appear when an item is selected
-- **Reset tray position:** Reset the tray to the primary monitor. Applies the next time the tray is opened.
+- **Reset tray position:** Move the tray back to the primary monitor
