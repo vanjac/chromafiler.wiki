@@ -4,7 +4,7 @@ chromafile currently requires Windows 8, 10, or 11 (64-bit only).
 
 ## Installation options
 
-![The "Choose Components" screen of the installer](https://user-images.githubusercontent.com/8228102/173205665-c2ca2dc0-9ec4-4627-98e9-cbd1dbb0e3fd.png)
+![The "Choose Components" screen of the installer](https://user-images.githubusercontent.com/8228102/181713000-d9d52bcc-b9a8-479b-bc4f-16c74e0f2e73.png)
 
 - **Start Menu Shortcut:** Add a shortcut to the start menu to launch chromafile.
 - **Add to folder context menu:** With this option checked, when you right click a folder in Windows File Explorer you will see an option to "Open in chromafile"
