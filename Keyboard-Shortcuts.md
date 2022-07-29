@@ -1,5 +1,6 @@
 - `Tab` or `Alt`+`Down`: Focus next window
 - `Shift`+`Tab` or `Alt`+`Up`: Focus previous window or open parent folder
+- `Ctrl`+`/`: Detach window from parent
 - `Ctrl`+`Shift`+`Tab`: Parent folders menu
 - `Ctrl`+`W`: Close window
 - `F5` or `Ctrl`+`R`: Refresh
