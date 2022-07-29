@@ -10,7 +10,7 @@ Selecting a different folder will replace this window. You can continue selectin
 
 Select a file to preview its contents. chromafile can preview images, text files, PDFs, and any other document with an installed [[preview handler|Installation#preview-handlers]].
 
-![An image being previewed in a chromafile window](https://user-images.githubusercontent.com/8228102/181127956-15a549ae-5733-4956-9ede-fe7fbffeeab0.png)
+![Files being previewed in chromafile](https://user-images.githubusercontent.com/8228102/181701812-ec331c86-9b69-4ea8-b491-cffbdb062343.gif)
 
 chromafile also supports [[keyboard navigation|Keyboard shortcuts]]. Use the up/down arrows to select items in the current window, and Tab/Shift-Tab to navigate between windows.
 
