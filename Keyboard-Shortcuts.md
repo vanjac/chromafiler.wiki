@@ -12,7 +12,7 @@
 
 ## File Explorer shortcuts
 
-The following Windows File Explorer shortcuts are also supported in chromabrowse folder windows:
+The following Windows File Explorer shortcuts are also supported in chromafile folder windows:
 
 #### General
 - `Ctrl`+`Z`/`Y`: Undo/Redo
