@@ -8,4 +8,4 @@ Currently the tray must be manually positioned where you want it. Drag the box i
 
 To close the tray, right click the upper-left corner and choose Close.
 
-If the tray ever disappears behind the taskbar, it should reappear when you focus any other window. This is a [bug](https://github.com/vanjac/chromabrowse/issues/98).
+If the tray ever disappears behind the taskbar, it should reappear when you focus any other window. This is a [bug](https://github.com/vanjac/chromafile/issues/98).
