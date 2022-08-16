@@ -5,7 +5,7 @@ The Settings dialog can be opened in three ways:
 
 ## General
 
-![The "general" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/181693698-396dc76b-a7ed-486f-acaf-17823d53d174.png)
+![The "general" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/184808705-df523907-bc3c-44e5-a03e-72c2521091e4.png)
 
 - **Starting folder:** The folder that appears when first launching chromafile, or when you middle-click / shift-click the taskbar icon. You can select any folder with a file browser or choose one of the [special folders](https://en.wikipedia.org/wiki/Special_folder) in the dropdown, which have special syntax:
   - `shell:Desktop`: Desktop folder
@@ -17,7 +17,7 @@ The Settings dialog can be opened in three ways:
 - **Show info text:** Enable the [[info text|Parts of a window]] at the top of the window
 - **Show toolbar:** Enable the [[toolbar buttons|Parts of a window]] at the top of the window
 - **Use Preview Handlers:** Use installed [[Preview Handler|Installation#preview-handlers]] extensions to display previews for files (eg. PDFs)
-- **Enable text preview:** Enable an alternative preview window for some text files. This will override any installed preview handlers.
+- **Enable text editor:** Enable the (experimental) built-in text editor
 - **File Explorer options:** Open the File Explorer Options control panel. Some of these options also affect chromafile windows, for example:
   - *Always show icons, never thumbnails*
   - *Decrease space between items* (Windows 11)
