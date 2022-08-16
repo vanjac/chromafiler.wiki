@@ -11,6 +11,7 @@
 #### [[Proxy Icon]]:
 - `F10`: Open context menu
 - `Shift`+`F2`: Rename
+- `Ctrl`+`Shift`+`D`: Delete
 
 ## File Explorer shortcuts
 
@@ -19,6 +20,7 @@ The following Windows File Explorer shortcuts are also supported in chromafile f
 #### General
 - `Ctrl`+`Z`/`Y`: Undo/Redo
 - `Ctrl`+`Shift`+`N`: New folder
+- `Ctrl`+`N`: New text file (chromafile only)
 
 #### Selection
 - Up/Down/Left/Right/`PgUp`/`PgDn`/`Home`/`End`: Move selection
@@ -47,3 +49,14 @@ The following Windows File Explorer shortcuts are also supported in chromafile f
 - `F6`: Focus column header in details view
 - `Shift`+`F6`: Focus files in details view
 - `Ctrl`+`Numpad +`: Resize details columns to fit content
+
+## Text editor shortcuts
+
+- `Ctrl`+`Z`/`Y`: Undo/Redo
+- `Ctrl`+`S`: Save
+- `Ctrl`+`F`: Find
+- `F3`: Find next
+- `Shift`+`F3`: Find previous
+- `Ctrl`+`H`: Replace
+- `Tab`: Indent selection
+- `Shift`+`Tab`: Unindent selection
