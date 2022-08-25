@@ -8,7 +8,7 @@
 - `Ctrl`+`,`: Open [[Settings]]
 - `F1`: Open the [[wiki|Home]] in a web browser
 
-#### [[Proxy Icon]]:
+#### [[Proxy operations|Proxy icon]]:
 - `F10`: Open context menu
 - `Shift`+`F2`: Rename
 - `Ctrl`+`Shift`+`D`: Delete
