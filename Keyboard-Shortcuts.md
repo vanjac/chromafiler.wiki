@@ -50,7 +50,7 @@ The following Windows File Explorer shortcuts are also supported in chromafile f
 - `Shift`+`F6`: Focus files in details view
 - `Ctrl`+`Numpad +`: Resize details columns to fit content
 
-## Text editor shortcuts
+## [[Text editor]] shortcuts
 
 - `Ctrl`+`Z`/`Y`: Undo/Redo
 - `Ctrl`+`S`: Save
