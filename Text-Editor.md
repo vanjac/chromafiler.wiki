@@ -1,4 +1,4 @@
-chromafile includes a built-in text editor (currently [[disabled by default|Settings#general]]), for quick edits without launching a new program. It is intended as a simple replacement for Windows Notepad with a few extra features. (I do not plan to add more advanced features like syntax highlighting).
+chromafile includes a built-in text editor (currently [[disabled by default|Settings#general]]) allowing for quick edits without launching another program. It is intended as a simple replacement for Windows Notepad with a few extra features. (I do not plan to add more advanced features like syntax highlighting).
 
 Most editing features can be accessed through the right-click context menu or by [[keyboard shortcuts|Keyboard-Shortcuts#text-editor-shortcuts]]. For the most part it functions very similarly to Notepad. Differences are covered below.
 
