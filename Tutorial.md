@@ -8,7 +8,7 @@ Selecting a different folder will replace this window. You can continue selectin
 
 ![Building a chain of chromafile windows](https://user-images.githubusercontent.com/8228102/181133913-a9a350d9-a2c5-4b74-8ba4-a7e55c08be3f.gif)
 
-Select a file to preview its contents. chromafile can preview images, text files, PDFs, and any other document with an installed [[preview handler|Installation#preview-handlers]].
+Select a file to preview its contents. chromafile can display images, [[text files|Text Editor]], PDFs, and any other document with an installed [[preview handler|Installation#preview-handlers]].
 
 ![Files being previewed in chromafile](https://user-images.githubusercontent.com/8228102/181701812-ec331c86-9b69-4ea8-b491-cffbdb062343.gif)
 
