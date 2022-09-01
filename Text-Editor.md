@@ -2,6 +2,8 @@ chromafile includes a built-in text editor (currently [[disabled by default|Sett
 
 Most editing features can be accessed through the right-click context menu or by [[keyboard shortcuts|Keyboard-Shortcuts#text-editor-shortcuts]]. For the most part it functions very similarly to Notepad. Differences are covered below.
 
+Note that installed [[preview handlers|Installation#preview-handlers]] that handle text files (like the PowerToys source code previewer) will override the text editor for those file types.
+
 ## Additional features
 
 - **Auto-indent:** When you press Enter on a line starting with some amount of whitespace, that whitespace will be carried over to the next line.
