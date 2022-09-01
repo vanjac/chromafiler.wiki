@@ -17,7 +17,7 @@ The Settings dialog can be opened in three ways:
 - **Show info text:** Enable the [[info text|Parts of a window]] at the top of the window
 - **Show toolbar:** Enable the [[toolbar buttons|Parts of a window]] at the top of the window
 - **Use Preview Handlers:** Use installed [[Preview Handler|Installation#preview-handlers]] extensions to display previews for files (eg. PDFs)
-- **Enable text editor:** Enable the (experimental) built-in text editor
+- **Enable text editor:** Enable the (experimental) built-in [[text editor]]
 - **File Explorer options:** Open the File Explorer Options control panel. Some of these options also affect chromafile windows, for example:
   - *Always show icons, never thumbnails*
   - *Decrease space between items* (Windows 11)
