@@ -8,7 +8,7 @@ The icons in the header of each window serve more than just decorative purpose. 
 - **Right-click** the proxy to display a context menu
 
   ![A file context menu displaying next to the proxy icon](https://user-images.githubusercontent.com/8228102/173205329-34274a83-6017-4ddd-906f-00dff711147c.png)
-- Choose **Rename** in this context menu to edit the file name in-place (you may need to click Refresh to see your changes take effect)
+- Choose **Rename** in this context menu to edit the file name in-place
 
   ![A file name being edited in the header of a chromafile window](https://user-images.githubusercontent.com/8228102/173205390-d31c574f-4eca-413a-911d-dd8cb71206d7.png)
 
