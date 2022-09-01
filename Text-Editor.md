@@ -9,7 +9,7 @@ Most editing features can be accessed through the right-click context menu or by
 
 ## Open/Save
 
-The chromafile text editor does not use open/save dialog boxes. All text windows correspond to an existing file (there is no concept of an unsaved file that does not exist on the disk). This file can be manipulated through the [[Proxy|Proxy Icon]] in the window header, including renaming or dragging-and-dropping (while holding shift) to another destination. You can also click the [[parent button|Parts of a window]] to show the file its containing folder, for additional operations. This is the benefit to having a text editor integrated into the file manager.
+The chromafile text editor does not use open/save dialog boxes. All text windows correspond to an existing file (there is no concept of an unsaved file that does not exist on the disk). This file can be manipulated through the [[Proxy|Proxy Icon]] in the window header, including renaming or dragging-and-dropping (while holding shift) to another destination. You can also click the <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e973.png" width="16px" height="16px"> [[parent button|Parts of a window]] to show the file its containing folder for additional operations, or the <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e74d.png" width="16px" height="16px"> delete button in the toolbar to immediately delete the file. This is the benefit to having a text editor integrated into the file manager.
 
 I'm not a fan of open/save boxes as a UI concept, and part of my goal in implementing this text editor was to demonstrate how they could be eliminated.
 
