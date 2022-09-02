@@ -1,4 +1,4 @@
-chromafile includes a built-in text editor (currently [[disabled by default|Settings#general]]) allowing for quick edits without launching another program. It is intended as a simple replacement for Windows Notepad with a few extra features. (I do not plan to add more advanced features like syntax highlighting).
+chromafile includes a built-in text editor allowing for quick edits without launching another program. It is intended as a simple replacement for Windows Notepad with a few extra features. (I do not plan to add more advanced features like syntax highlighting).
 
 Most editing features can be accessed through the right-click context menu or by [[keyboard shortcuts|Keyboard-Shortcuts#text-editor-shortcuts]]. For the most part it functions very similarly to Notepad. Differences are covered below.
 
@@ -17,4 +17,8 @@ I'm not a fan of open/save boxes as a UI concept, and part of my goal in impleme
 
 ## Scratch files
 
-You can right-click the chromafile icon in your taskbar and choose "New Scratch File" to create and open an empty text file on your desktop named "scratch.txt". You can then rename and move this file as described above. This is the easiest way to launch the text editor without an existing file. If a scratch file is closed without saving any changes, it will be automatically deleted.
+You can right-click the chromafile icon in your taskbar and choose "New Scratch File" to create and open an empty text file on your Desktop named "scratch.txt" ([[configurable|Settings#text-editor]]). You can then rename and move this file as described above. This is the easiest way to launch the text editor without an existing file. If a scratch file is closed without saving any changes, it will be automatically deleted.
+
+## Known issues
+
+- With word-wrap enabled, the line numbers will be incorrect (each time a line wraps it is counted as a new line). Selection indent commands will also not work correctly. See issue [#143](https://github.com/vanjac/chromafile/issues/143)
