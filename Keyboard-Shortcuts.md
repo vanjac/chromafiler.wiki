@@ -8,6 +8,9 @@
 - `Ctrl`+`,`: Open [[Settings]]
 - `F1`: Open the [[wiki|Home]] in a web browser
 
+#### Global shortcuts
+- `Win`+`Alt`+`C`: Press at any time to focus the [[Tray]]
+
 #### [[Proxy operations|Proxy icon]]:
 - `F10`: Open context menu
 - `Shift`+`F2`: Rename
