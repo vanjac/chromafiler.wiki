@@ -63,3 +63,6 @@ The following Windows File Explorer shortcuts are also supported in chromafile f
 - `Ctrl`+`H`: Replace
 - `Tab`: Indent selection
 - `Shift`+`Tab`: Unindent selection
+- `Ctrl`+`+`: Increase font size
+- `Ctrl`+`-`: Decrease font size
+- `Ctrl`+`0`: Reset font size
