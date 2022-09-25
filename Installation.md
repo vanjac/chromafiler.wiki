@@ -1,16 +1,14 @@
-You can download the latest build on the [Releases](https://github.com/vanjac/chromafiler/releases) page. ChromaFiler can be downloaded as either an *installer* or a *standalone executable*. The installer is recommended, it can automatically create a Start Menu entry and extra features like context menu shortcuts. The standalone is only required if you don't have Administrator privileges on your account.
-
-ChromaFiler currently requires Windows 8, 10, or 11 (64-bit only).
+You can download the installer for the latest version on the [Releases](https://github.com/vanjac/chromafiler/releases) page. ChromaFiler currently requires Windows 8, 10, or 11 (64-bit only).
 
 ## Installation options
 
-![The "Choose Components" screen of the installer](https://user-images.githubusercontent.com/8228102/181713000-d9d52bcc-b9a8-479b-bc4f-16c74e0f2e73.png)
+![The "Choose Components" screen of the installer](https://user-images.githubusercontent.com/8228102/192127650-072a4a26-cf76-4e81-8ea9-c87fe845c4c9.png)
 
-- **Start Menu Shortcut:** Add a shortcut to the start menu to launch ChromaFiler.
+- **Start Menu Shortcut:** Add a shortcut to the Start Menu to launch ChromaFiler.
+- **Add to Open With menu:** This will add ChromaFiler as an option in the "Open with" menu for all file types (you may need to pick "Choose another app" to find it). This can be useful for setting text files to open in the ChromaFiler [[text editor]] by default.
 - **Add to folder context menu:** With this option checked, when you right click a folder in Windows File Explorer you will see an option to "Open in ChromaFiler"
 
   ![A folder context menu including the "Open in ChromaFiler" option](https://user-images.githubusercontent.com/8228102/173205715-21cb8330-b39a-4617-ba77-7143a9e55174.png)
-- **Make default file browser:** With this option checked, ChromaFiler will open all folders by default -- if you double-click a folder on your desktop, it will open in ChromaFiler instead of File Explorer. Since this option replaces built-in Windows functionality it is considered experimental and potentially dangerous, so use at your own risk.
 
 ## Preview handlers
 
