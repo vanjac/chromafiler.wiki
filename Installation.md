@@ -10,6 +10,12 @@ You can download the installer for the latest version on the [Releases](https://
 
   ![A folder context menu including the "Open in ChromaFiler" option](https://user-images.githubusercontent.com/8228102/173205715-21cb8330-b39a-4617-ba77-7143a9e55174.png)
 
+### Installer error codes
+
+- 0: No error
+- 1: Installation aborted by user (cancel button)
+- 2: Installation aborted by script
+
 ## Preview handlers
 
 ChromaFiler functionality can be expanded by installing other programs that come with "preview handlers" -- these are extensions included with some software that allow displaying extra content in the Preview Pane in File Explorer.
