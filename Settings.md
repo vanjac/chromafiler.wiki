@@ -5,7 +5,7 @@ The Settings dialog can be opened in three ways:
 
 ## General
 
-![The "general" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/188059428-68b896bc-7b7f-44f2-94c8-3649e521a4aa.png)
+![The "General" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/192127994-529440c6-446f-4619-9a4d-ab013db8e4db.png)
 
 - **Starting folder:** The folder that appears when first launching ChromaFiler, or when you middle-click / shift-click the taskbar icon. You can select any folder with a file browser or choose one of the [special folders](https://en.wikipedia.org/wiki/Special_folder) in the dropdown, which have special syntax:
   - `shell:Desktop`: Desktop folder
@@ -28,7 +28,7 @@ The Settings dialog can be opened in three ways:
 
 These settings apply to the built-in [[text editor]].
 
-![The "text editor" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/188059481-ae5f6d25-f064-45f1-b911-4396c06e893c.png)
+![The "Text Editor" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/192128052-6ae8ff9a-0c82-4082-bce8-7506abe31dab.png)
 
 - **Enable text editor:** All files that would normally be previewed as text files will be opened with the text editor. This also includes files without extensions. Any installed preview handlers for text files (eg. PowerToys) will _override_ the built-in text editor.
 - **Font:** Adjust the text font, size, and style
@@ -41,10 +41,17 @@ These settings apply to the built-in [[text editor]].
 
 These settings apply to the [[Tray]] window.
 
-![The "tray" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/181693781-d027442f-c2b9-4718-974a-c8523b76b992.png)
+![The "Tray" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/192128087-003e92cc-5fc3-4a4d-af7a-be0263d53639.png)
 
 - **Show tray:** Check this to open the tray, using the currently selected folder path
 - **Open tray on startup:** Open the tray when you log in (it may take some time)
 - **Tray folder:** The folder displayed in the tray. Similar to the [[Starting folder|Settings#General]] setting you can choose from a set of special folders in the dropdown, or browse for your own.
 - **Tray direction:** Which side of the tray should windows appear when an item is selected
 - **Reset tray position:** Move the tray back to the primary monitor
+
+## Default Browser
+
+![The "Default Browser" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/192128110-d06ef1d1-9ed7-440b-95e7-401a59143f93.png)
+
+- **Set as default browser:** This will make ChromaFiler open all folders by default; eg. if you double-click a folder on your desktop, it will open in ChromaFiler instead of File Explorer. Since this option replaces built-in Windows functionality it could cause unexpected behavior.
+- **Reset default browser:** This will restore File Explorer as the default file browser.
