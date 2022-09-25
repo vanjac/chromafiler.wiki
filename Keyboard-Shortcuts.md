@@ -18,12 +18,12 @@
 
 ## File Explorer shortcuts
 
-The following Windows File Explorer shortcuts are also supported in chromafile folder windows:
+The following Windows File Explorer shortcuts are also supported in ChromaFiler folder windows:
 
 #### General
 - `Ctrl`+`Z`/`Y`: Undo/Redo
 - `Ctrl`+`Shift`+`N`: New folder
-- `Ctrl`+`N`: New text file (chromafile only)
+- `Ctrl`+`N`: New text file (ChromaFiler only)
 
 #### Selection
 - Up/Down/Left/Right/`PgUp`/`PgDn`/`Home`/`End`: Move selection
