@@ -1,4 +1,6 @@
-You can download the installer for the latest version on the [Releases](https://github.com/vanjac/chromafiler/releases) page. ChromaFiler currently requires Windows 8, 10, or 11 (64-bit only).
+You can download the installer for the latest version on the [Releases](https://github.com/vanjac/chromafiler/releases) page, or you can install directly from the [Microsoft Store](https://apps.microsoft.com/store/detail/XPFFWH44RPBGQJ). The Microsoft Store version provides fewer options during installation (single-user only, all features enabled). ChromaFiler currently requires Windows 8, 10, or 11 (64-bit only).
+
+ChromaFiler is still in development and currently does not have automatic update support, so be sure to check back for new releases.
 
 ## Installation options
 
