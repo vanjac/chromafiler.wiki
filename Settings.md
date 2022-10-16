@@ -16,7 +16,7 @@ The Settings dialog can be opened in three ways:
 - **Default window sizes:** The default window dimensions for folders and files, given as *width x height* in pixels. If you resize a particular folder window, it will remember its size and will not be affected by this setting.
 - **Show info text:** Enable the [[info text|Parts of a window]] at the top of the window
 - **Show toolbar:** Enable the [[toolbar buttons|Parts of a window]] at the top of the window
-- **Use Preview Handlers:** Use installed [[Preview Handler|Installation#preview-handlers]] extensions to display previews for files (eg. PDFs)
+- **Use Preview Handlers:** Use installed [[Preview Handler|Preview Handlers]] extensions to display previews for files (eg. PDFs)
 - **File Explorer options:** Open the File Explorer Options control panel. Some of these options also affect ChromaFiler windows, for example:
   - *Always show icons, never thumbnails*
   - *Decrease space between items* (Windows 11)
@@ -30,7 +30,7 @@ These settings apply to the built-in [[text editor]].
 
 ![The "Text Editor" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/192128052-6ae8ff9a-0c82-4082-bce8-7506abe31dab.png)
 
-- **Enable text editor:** All files that would normally be previewed as text files will be opened with the text editor. This also includes files without extensions. Any installed preview handlers for text files (eg. PowerToys) will _override_ the built-in text editor.
+- **Enable text editor:** All files that would normally be previewed as plain text files will be opened with the text editor. This also includes files without extensions. To configure which file types are opened by the text editor, see [[Preview Handlers|Preview-Handlers#change-preview-handler-associations]].
 - **Font:** Adjust the text font, size, and style
 - **Word wrap:** Wrap lines at the edges, avoiding horizontal scrolling (note some [[bugs|Text-Editor#known-issues]] related to this feature)
 - **Auto-indent:** When enabled, whitespace at the start of lines is preserved when you press Enter
