@@ -57,6 +57,7 @@ The following Windows File Explorer shortcuts are also supported in ChromaFiler 
 
 - `Ctrl`+`Z`/`Y`: Undo/Redo
 - `Ctrl`+`S`: Save
+- `Ctrl`+ Up/Down: Navigate up/down by line
 - `Ctrl`+`F`: Find
 - `F3`: Find next
 - `Shift`+`F3`: Find previous
