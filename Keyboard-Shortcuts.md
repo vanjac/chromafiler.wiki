@@ -61,8 +61,8 @@ The following Windows File Explorer shortcuts are also supported in ChromaFiler 
 - `F3`: Find next
 - `Shift`+`F3`: Find previous
 - `Ctrl`+`H`: Replace
-- `Tab`: Indent selection
-- `Shift`+`Tab`: Unindent selection
+- `Tab` or `Ctrl`+`I`: Indent selection
+- `Shift`+`Tab` or `Ctrl`+`Shift`+`I`: Unindent selection
 - `Ctrl`+`+`: Increase font size
 - `Ctrl`+`-`: Decrease font size
 - `Ctrl`+`0`: Reset font size
