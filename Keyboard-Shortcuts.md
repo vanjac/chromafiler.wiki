@@ -27,9 +27,9 @@ The following Windows File Explorer shortcuts are also supported in ChromaFiler 
 
 #### Selection
 - Up/Down/Left/Right/`PgUp`/`PgDn`/`Home`/`End`: Move selection
+  - `Space`: Select focused item
   - +`Shift`: Select multiple
   - +`Ctrl`: Move focus outline without changing selection
-  - `Space`: Select focused item
 - `Ctrl`+`A`: Select all
 
 #### Actions
