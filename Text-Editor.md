@@ -2,7 +2,7 @@ ChromaFiler includes a built-in text editor allowing for quick edits without lau
 
 Most editing features can be accessed through the right-click context menu or by [[keyboard shortcuts|Keyboard-Shortcuts#text-editor-shortcuts]]. For the most part it functions very similarly to Notepad. Differences are covered below.
 
-Note that installed [[preview handlers|Installation#preview-handlers]] that handle text files (like the PowerToys source code previewer) will override the text editor for those file types.
+To configure which file types are opened by the text editor, see [[Preview Handlers|Preview-Handlers#change-preview-handler-associations]].
 
 ## Additional features
 
