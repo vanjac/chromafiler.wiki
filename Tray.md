@@ -9,4 +9,3 @@ Currently the tray must be manually positioned where you want it. Drag the box i
 ## Known issues:
 - If the tray ever disappears behind the taskbar, it should reappear when you click any open window or the Desktop. This is a [bug](https://github.com/vanjac/chromafiler/issues/98).
 - If you've set the tray to open at startup, it may take a few seconds to show up. It might help to turn off some other startup apps in Windows Settings that you're not using, like Microsoft Edge or OneDrive.
-- Sometimes the Windows taskbar will lose its topmost status and allow other windows to appear on top of it. This appears to be a Windows bug and is not caused by ChromaFiler.
