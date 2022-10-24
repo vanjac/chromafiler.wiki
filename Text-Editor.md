@@ -1,3 +1,5 @@
+![Screenshot of the ChromaFiler text editor editing its own source code](https://user-images.githubusercontent.com/8228102/197649038-6500bfad-3f12-4948-aee4-36fcd574e428.png)
+
 ChromaFiler includes a built-in text editor allowing for quick edits without launching another program. It is intended as a simple replacement for Windows Notepad with a few extra features. (I do not plan to add more advanced features like syntax highlighting).
 
 Most editing features can be accessed through the right-click context menu or by [[keyboard shortcuts|Keyboard-Shortcuts#text-editor-shortcuts]]. For the most part it functions very similarly to Notepad. Differences are covered below.
