@@ -56,7 +56,7 @@ These settings apply to the [[Tray]] window.
 - **Set as default browser:** This will make ChromaFiler open all folders by default; eg. if you double-click a folder on your desktop, it will open in ChromaFiler instead of File Explorer. Since this option replaces built-in Windows functionality it could cause unexpected behavior.
 - **Reset default browser:** This will restore File Explorer as the default file browser.
 
-## About
+## Update/About
 
 ![The "About" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/197648213-327687ce-1e8e-4d92-a684-b72cb32d48ae.png)
 
