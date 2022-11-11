@@ -56,6 +56,7 @@ These settings apply to the [[Tray]] window.
 
 ## Update/About
 
-![The "About" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/197648213-327687ce-1e8e-4d92-a684-b72cb32d48ae.png)
+![The "About" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/201292699-368673c2-900b-451c-b4f9-f77b508a9db8.png)
 
 - **Check for updates:** If an updated version is available, you will be taken to a web page to download the installer.
+- **Automatically check for updates weekly:** ChromaFiler will notify you if it finds an update available online
