@@ -7,7 +7,7 @@
 - **Toolbar:** Buttons for common actions. This can be hidden in [[Settings]].
   - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e948.png" width="16px" height="16px"> **New** _(Folder)_: Create a new folder or file from a template
   - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e890.png" width="16px" height="16px"> **View** _(Folder)_: Change view mode (icons, list, details...)
+  - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e72c.png" width="16px" height="16px"> **Refresh** _(Folder)_: Reload the folder with any changes to its contents. This should normally happen automatically.
   - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e74e.png" width="16px" height="16px"> **Save** _([[Text editor]])_
   - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e74d.png" width="16px" height="16px"> **Delete file** _([[Text editor]])_
-  - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e72c.png" width="16px" height="16px"> **Refresh:** Reload the file with any changes. If the file has moved or been renamed, this button will attempt to track its new location.
   - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e713.png" width="16px" height="16px"> **Settings:** Open [[Settings]]
