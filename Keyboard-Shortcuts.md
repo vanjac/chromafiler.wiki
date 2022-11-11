@@ -16,14 +16,12 @@
 - `Shift`+`F2`: Rename
 - `Ctrl`+`Shift`+`D`: Delete
 
-## File Explorer shortcuts
-
-The following Windows File Explorer shortcuts are also supported in ChromaFiler folder windows:
+## Folder shortcuts
 
 #### General
 - `Ctrl`+`Z`/`Y`: Undo/Redo
 - `Ctrl`+`Shift`+`N`: New folder
-- `Ctrl`+`N`: New text file (ChromaFiler only)
+- `Ctrl`+`N`: New text file
 
 #### Selection
 - Up/Down/Left/Right/`PgUp`/`PgDn`/`Home`/`End`: Move selection
@@ -31,10 +29,10 @@ The following Windows File Explorer shortcuts are also supported in ChromaFiler 
   - +`Shift`: Select multiple
   - +`Ctrl`: Move focus outline without changing selection
 - `Ctrl`+`A`: Select all
+- `Esc`: Deselect all and cancel cut
 
 #### Actions
 - `Ctrl`+`X`/`C`/`V`: Cut/Copy/Paste
-  - `Esc`: Cancel cut
 - `Enter`: Open
 - `F2`: Rename
 - `Delete` or `Ctrl`+`D`: Delete
