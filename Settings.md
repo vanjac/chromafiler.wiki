@@ -18,7 +18,6 @@ The Settings dialog can be opened in three ways:
 - **Show toolbar:** Enable the [[toolbar buttons|Parts of a window]] at the top of the window
 - **Use Preview Handlers:** Use installed [[Preview Handler|Preview Handlers]] extensions to display previews for files (eg. PDFs)
 - **File Explorer options:** Open the File Explorer Options control panel. Some of these options also affect ChromaFiler windows, for example:
-  - *Always show icons, never thumbnails*
   - *Show hidden files, folders, and drives*
   - *Hide extensions for known file types*
   - *Use check boxes to select items*
