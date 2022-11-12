@@ -17,7 +17,7 @@ Windows has some useful [special folders](https://en.wikipedia.org/wiki/Special_
 - `shell:AppsFolder` (Windows 8+): List of all installed applications that would normally appear in the Start menu
 - `shell:Recent`: List of recently opened files
 - `shell:History`: Recent files, organized by date
-- `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}`: Quick Access (Windows 10) / Home (Windows 11)
+- `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}` (Windows 10+): Quick Access / Home
 
 ## Search
 
