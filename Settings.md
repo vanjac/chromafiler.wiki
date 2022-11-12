@@ -12,7 +12,7 @@ The Settings dialog can be opened in three ways:
   - `shell:MyComputerFolder`: "This PC"
   - `shell:Links`: Links folder
   - `shell:Recent`: Recent Items
-  - `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}`: Quick access (Windows 10+)
+  - `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}`: Quick access / Home (Windows 10+)
 - **Default window sizes:** The default window dimensions for folders and files, given as *width x height* in pixels. If you resize a particular folder window, it will remember its size and will not be affected by this setting.
 - **Show info text:** Enable the [[info text|Parts of a window]] at the top of the window
 - **Show toolbar:** Enable the [[toolbar buttons|Parts of a window]] at the top of the window
