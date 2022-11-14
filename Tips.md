@@ -8,7 +8,7 @@ Various tricks that don't fit in other pages:
   - Make a copy of the ChromaFiler shortcut and rename to "New Scratch File"
   - Right click this new shortcut and open Properties. At the end of the text in the "Target" box, add a space and type ` /scratch`. You can also optionally change the icon of the shortcut.
   - Apply your settings. You should now find "New Scratch File" in your Start menu.
-- Add the ChromaFiler install directory to the `PATH` environment variable to launch it anywhere from a command line or the Run dialog. Use `chromafiler .` to open the current working directory. If you have ChromaFiler [[installed as your default file browser|Installation#installation-options]], you can also use the `start` command to open ChromaFiler to any folder.
+- Add the ChromaFiler install directory to the `PATH` environment variable to launch it anywhere from a command line or the Run dialog. Use `chromafiler .` to open the current working directory. If you have ChromaFiler [[installed as your default file browser|Settings#default-browser]] you can also use the `start` command to open ChromaFiler to any folder.
 
 ## Special Folders
 
