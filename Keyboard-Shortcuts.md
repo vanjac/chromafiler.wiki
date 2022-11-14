@@ -45,7 +45,6 @@
 - `Ctrl`+`Shift`+`5`: List
 - `Ctrl`+`Shift`+`6`: Details
 - `Ctrl`+`Shift`+`7`: Tiles
-- `Ctrl`+`Shift`+`8`: Content
 - `Ctrl` + Mouse Wheel: Zoom icons
 - `F6`: Focus column header in details view
 - `Shift`+`F6`: Focus files in details view
