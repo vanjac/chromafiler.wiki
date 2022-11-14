@@ -20,3 +20,5 @@ I'm not a fan of open/save boxes as a UI concept, and part of my goal in impleme
 ## Scratch files
 
 You can right-click the ChromaFiler icon in your taskbar and choose "New Scratch File" to create and open an empty text file on your Desktop named "scratch.txt" ([[configurable|Settings#text-editor]]). You can then rename and move this file as described above. This is the easiest way to launch the text editor without an existing file. If a scratch file is closed without saving any changes, it will be automatically deleted.
+
+[[Instructions for adding the "New Scratch File" shortcut to your taskbar|Tips#shortcuts]]
