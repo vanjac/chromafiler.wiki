@@ -32,3 +32,4 @@ Next, check out these pages to learn about more advanced features of ChromaFiler
 - [[Parts of a window]]
 - [[Proxy Icon]]
 - [[Tray]]
+- [[Text Editor]]
