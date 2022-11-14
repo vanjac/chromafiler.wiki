@@ -10,7 +10,8 @@ ChromaFiler is still in development, so be sure to [[check for updates|Settings#
 - **Add to Open With menu:** This will add ChromaFiler as an option in the "Open with" menu for all file types (you may need to pick "Choose another app" to find it). This can be useful for setting text files to open in the ChromaFiler [[text editor]] by default.
 - **Add to folder context menu:** With this option checked, when you right click a folder in Windows File Explorer you will see an option to "Open in ChromaFiler"
 
-  ![A folder context menu including the "Open in ChromaFiler" option](https://user-images.githubusercontent.com/8228102/173205715-21cb8330-b39a-4617-ba77-7143a9e55174.png)
+![A folder context menu including the "Open in ChromaFiler" option](https://user-images.githubusercontent.com/8228102/201656572-3580c4b4-40c5-4089-b39d-8893d8879e4c.png)
+
 
 ### Installer error codes
 
