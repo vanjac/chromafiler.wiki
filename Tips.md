@@ -22,3 +22,7 @@ Windows has some useful [special folders](https://en.wikipedia.org/wiki/Special_
 ## Search
 
 ChromaFiler can view saved "Search Results" folders. These are special folders which automatically update their contents based on your search criteria. They can be created using File Explorer ([instructions here](https://www.makeuseof.com/windows-save-file-explorer-search/))
+
+## Right-click drag
+
+Currently [[proxy icons|proxy icon]] don't support right-click drags. This can occasionally be a useful operation, for example to extract a zip file to a specific destination. As a workaround, you can begin a drag with the left mouse button, then switch to the right in the middle of the drag. While holding the left button, press the right and then release the left. When you let go of the right button at the destination, you will get a menu of options for moving the file, beyond what's available with the standard modifier keys.
