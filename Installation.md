@@ -12,6 +12,9 @@ ChromaFiler is still in development, so be sure to [[check for updates|Settings#
 
 ![A folder context menu including the "Open in ChromaFiler" option](https://user-images.githubusercontent.com/8228102/201656572-3580c4b4-40c5-4089-b39d-8893d8879e4c.png)
 
+### Installing
+
+If you're updating an older version of ChromaFiler, the installation will not continue until all ChromaFiler windows are closed. This includes the [[Tray]].
 
 ### Installer error codes
 
