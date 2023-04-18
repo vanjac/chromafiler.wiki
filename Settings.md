@@ -1,4 +1,4 @@
-The Settings dialog can be opened by choosing "ChromaFiler Settings" in the menu <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e712.png" width="16px" height="16px"> (if it's visible) or by pressing `Ctrl`+`,`
+The Settings dialog can be opened by choosing "ChromaFiler Settings" in the menu (<img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e712.png" width="16px" height="16px">), if it's visible, or by pressing `Ctrl`+`,`
 
 ## General
 
