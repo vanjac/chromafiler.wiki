@@ -1,4 +1,6 @@
-You can download the installer for the latest version on the [Releases](https://github.com/vanjac/chromafiler/releases) page (64-bit only), or you can install from the [Microsoft Store](https://apps.microsoft.com/store/detail/XPFFWH44RPBGQJ). The Microsoft Store version provides fewer options during installation (single-user only, all features enabled), but it may be less likely to trigger antivirus software. ChromaFiler currently works on Windows 8, 10, or 11 (and is [mostly](https://github.com/vanjac/chromafiler/issues?q=is%3Aopen+label%3Awindows7+label%3Abug) functional on Windows 7).
+ChromaFiler currently works on Windows 7, 8, 10, or 11. You can download the installer for the latest version on the [Releases](https://github.com/vanjac/chromafiler/releases) page. Make sure to get the correct version (32 or 64-bit) matching your Windows installation (if you're unsure, try 64-bit).
+
+ChromaFiler is also available from the [Microsoft Store](https://apps.microsoft.com/store/detail/XPFFWH44RPBGQJ). The Microsoft Store version provides fewer options during installation (single-user only, all features enabled), but it may be less likely to trigger antivirus software.
 
 ChromaFiler is still in development, so be sure to [[check for updates|Settings#about]] periodically.
 

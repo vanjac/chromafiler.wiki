@@ -1,5 +1,6 @@
-- `Tab` or `Alt`+`Down`: Focus next window
-- `Shift`+`Tab` or `Alt`+`Up`: Focus previous window or open parent folder
+## Common shortcuts
+- `Alt`+`Down` or `Tab`: Focus next window
+- `Alt`+`Up` or `Shift`+`Tab`: Focus previous window or open parent folder
 - `Ctrl`+`/`: Detach window from parent
 - `Ctrl`+`Shift`+`/`: Close all parents
 - `Ctrl`+`Shift`+`Tab`: Parent folders menu
@@ -55,12 +56,14 @@
 - `Ctrl`+`Z`/`Y`: Undo/Redo
 - `Ctrl`+`S`: Save
 - `Ctrl`+ Up/Down: Navigate up/down by line
+- `Ctrl`+`L`: Select entire line(s)
 - `Ctrl`+`F`: Find
 - `F3`: Find next
 - `Shift`+`F3`: Find previous
 - `Ctrl`+`H`: Replace
 - `Tab` or `Ctrl`+`I`: Indent selection
 - `Shift`+`Tab` or `Ctrl`+`Shift`+`I`: Unindent selection
+- `Ctrl`+`Shift`+`W`: Toggle word-wrap
 - `Ctrl`+`+`: Increase font size
 - `Ctrl`+`-`: Decrease font size
 - `Ctrl`+`0`: Reset font size
