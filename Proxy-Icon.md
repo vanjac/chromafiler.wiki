@@ -14,7 +14,7 @@ The icons in the header of each window serve more than just decorative purpose. 
 
 - Choose **Delete** in this context menu (or press Ctrl+Shift+D) to delete the file. This will immediately close the window.
 
-- **Click and hold** until your cursor changes to "grab" the proxy, then drag it to a destination to move the file. You can also drag the proxy while holding **Ctrl** (to copy) or **Alt** (to make a shortcut), without holding first.
+- **Click and hold** until your cursor changes to "grab" the proxy, then drag it to a destination to move the file. You can also drag the proxy while holding **Ctrl** (to copy) or **Alt** (to make a shortcut), without holding the mouse first.
 - For folders or executables, you can **drag and drop** another file onto the proxy to move it into the folder or open it in the application.
 - **Hold alt and double-click** the proxy to display the file properties
 
