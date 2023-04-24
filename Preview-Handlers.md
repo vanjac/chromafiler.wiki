@@ -6,7 +6,7 @@ Preview Handlers are a type of Windows extension that come included with some so
 
 - Microsoft Office comes with preview handlers for Word, Excel, PowerPoint, and Visio.
 - [Windows Media Player](https://support.microsoft.com/en-us/windows/get-windows-media-player-81718e0d-cfce-25b1-aee3-94596b658287) allows you to preview audio and video files (see below)
-- [Microsoft PowerToys](https://github.com/microsoft/PowerToys) includes a collection of preview handlers of varying quality. The **SVG** and **Markdown** previewers are recommended, the PDF and Source Code previewers are not. (Windows 11 already comes with a built-in PDF previewer).
+- [Microsoft PowerToys](https://github.com/microsoft/PowerToys) includes a collection of preview handlers of varying quality. The **SVG** and **Markdown** previewers are recommended, the PDF and Source Code previewers are *not*. (Windows 11 already comes with a built-in PDF previewer, and ChromaFiler has a built-in [[text editor]]).
 - Windows itself comes preinstalled with preview handlers for many types of files including plain text, RTF, fonts, and HTML.
 
 ## Change preview handler associations
