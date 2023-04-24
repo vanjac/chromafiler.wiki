@@ -11,6 +11,7 @@ To configure which file types are opened by the text editor, see [[Preview Handl
 
 - **Auto-indent:** When you press Enter on a line starting with some amount of whitespace, that whitespace will be carried over to the next line.
 - **Indent selection:** With multiple lines selected, press Tab to add a tab character to the start of each line, and Shift+Tab to remove a tab from the start of each line.
+- **Line select:** Press Ctrl+L to expand your selection to the entire line(s), allowing quick operations on lines.
 
 ## Open/Save
 
