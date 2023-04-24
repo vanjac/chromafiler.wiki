@@ -5,7 +5,7 @@
 - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e973.png" width="16px" height="16px"> **Parent button:** Click to open the containing folder to the left. **Right-click** to open a menu of all containing folders.
 
   ![Parent folder menu](https://user-images.githubusercontent.com/8228102/232915396-b84420ec-2b57-41c1-8c2c-a10d0cfd9eb4.png)
-- **Info text:** Information about the file. **Hover** to read the full text if it's cut off. This can be hidden in [[Settings]].
+- **Info text:** Information about the file. Hover to read the full text if it's cut off. This can be hidden in [[Settings]].
 - **Toolbar:** Buttons for common actions. This can be hidden in [[Settings]].
   - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e948.png" width="16px" height="16px"> **New** _(Folder)_: Create a new folder or file from a template
   - <img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e890.png" width="16px" height="16px"> **View** _(Folder)_: Change view mode (icons, list, details...)
