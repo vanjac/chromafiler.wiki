@@ -4,7 +4,7 @@ The Tray is a special window that floats above your taskbar and allows quick acc
 
 The tray can be enabled in [[Settings|Settings#tray]]. By default it is set to display your Links folder (`C:\Users\[your name]\Links`). A special property of the Links folder is that dragging any file into it will create a shortcut by default (hold `Shift` to move instead).
 
-Currently the tray must be manually positioned where you want it. Drag the box in the upper-left corner to move the tray, and drag the bottom-right corner to resize. If you've moved your taskbar to another side of the screen (prior to Windows 11), you may want to change the tray direction in Settings.
+Currently the tray must be manually positioned where you want it. Drag the gray bar on the left/top to move the tray, and drag the bottom-right corner to resize. If you've moved your taskbar to another side of the screen (prior to Windows 11), you may want to change the tray direction in Settings.
 
 To adjust the size of the tray icons, hold Ctrl and scroll with the mouse wheel.
 
