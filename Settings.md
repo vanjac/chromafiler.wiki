@@ -27,7 +27,7 @@ These settings apply to the built-in [[text editor]].
 
 - **Enable text editor:** All files that would normally be previewed as plain text files will be opened with the text editor. This also includes files without extensions. To configure which file types are opened by the text editor, see [[Preview Handlers|Preview-Handlers#change-preview-handler-associations]].
 - **Font:** Adjust the text font, size, and style
-- **Word wrap:** Wrap lines at the edges, avoiding horizontal scrolling (note some [[bugs|Text-Editor#known-issues]] related to this feature)
+- **Word wrap:** Wrap lines at the edges, avoiding horizontal scrolling
 - **Auto-indent:** When enabled, whitespace at the start of lines is preserved when you press Enter
 - **Scratch folder:** The folder where new [[scratch files|Text-Editor#scratch-files]] are created
   - **File name:** Default file name for new scratch files (suffix automatically added in case of duplicates)
