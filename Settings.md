@@ -30,7 +30,7 @@ These settings apply to the built-in [[text editor]].
 - **Word wrap:** Wrap lines at the edges, avoiding horizontal scrolling
 - **Auto-indent:** When enabled, whitespace at the start of lines is preserved when you press Enter
 - **Scratch folder:** The folder where new [[scratch files|Text-Editor#scratch-files]] are created
-  - **File name:** Default file name for new scratch files (suffix automatically added in case of duplicates)
+  - **File name:** Default file name/extension for new scratch files (suffix automatically added in case of duplicates)
 
 ## Tray
 
