@@ -22,7 +22,7 @@ Drag any other window to separate it from its parent (or press Ctrl-/). This spl
 
 ![A window chain being detached from its parent](https://user-images.githubusercontent.com/8228102/181131731-17dd22c4-b0c4-451b-88fd-bb9941787639.gif)
 
-When you detach a window from its parent, it gains a left-arrow icon in its corner. Clicking this (or pressing Shift-Tab) will open the containing folder to the left.
+When you detach a window from its parent, it gains a left-arrow icon in its corner. Clicking this (or pressing Shift-Tab) will open the containing folder to the left. You can also Right-click to open a menu of parent folders.
 
 ![Building a chain to the left by clicking the parent buttons](https://user-images.githubusercontent.com/8228102/181132185-35c9146d-bae7-46d2-bd3b-75b985d4f4c4.gif)
 
