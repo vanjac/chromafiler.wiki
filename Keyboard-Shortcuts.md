@@ -75,7 +75,7 @@
 - `Ctrl`+`~`: Tilde accent dead key (ãñõ)
 - `Ctrl`+`;`: Dieresis dead key (äëïöü)
 - `Ctrl`+`Shift`+`6`: Circumflex dead key (âêîôû)
-- `Ctrl`+`Shift`+`'`: Toggle smart quotes (`“”`)
+- `Ctrl`+`Shift`+`'`: Toggle smart quotes (`“ ”` vs `" "`)
 - `Ctrl`+`Shift`+`Alt`+`!`: Insert ¡
 - `Ctrl`+`Shift`+`Alt`+`?`: Insert ¿
 - `Ctrl`+`Alt`+`E`: Insert €
