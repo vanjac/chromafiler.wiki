@@ -68,4 +68,14 @@
 - `Ctrl`+`-`: Decrease font size
 - `Ctrl`+`0`: Reset font size
 
-[More text editor shortcuts](https://devblogs.microsoft.com/math-in-office/richedit-hot-keys/)
+#### Special characters
+
+- `Alt`+`X`: Replace Unicode hex code with special character (or vice versa)
+- `Ctrl`+`` ` ``: Grave accent dead key
+- `Ctrl`+`~`: Tilde accent dead key
+- `Ctrl`+`;`: Dieresis accent dead key
+- `Ctrl`+`Shift`+`6`: Caret accent dead key
+- `Ctrl`+`Shift`+`'`: Toggle smart quotes
+- `Ctrl`+`Shift`+`Alt`+`!`: Insert ¡
+- `Ctrl`+`Shift`+`Alt`+`?`: Insert ¿
+- `Ctrl`+`Alt`+`E`: Insert €
