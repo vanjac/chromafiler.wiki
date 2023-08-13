@@ -71,11 +71,11 @@
 #### Special characters
 
 - `Alt`+`X`: Replace Unicode hex code with special character (or vice versa)
-- `Ctrl`+`` ` ``: Grave accent dead key
-- `Ctrl`+`~`: Tilde accent dead key
-- `Ctrl`+`;`: Dieresis accent dead key
-- `Ctrl`+`Shift`+`6`: Caret accent dead key
-- `Ctrl`+`Shift`+`'`: Toggle smart quotes
+- `Ctrl`+`` ` ``: Grave accent dead key (àèìòù)
+- `Ctrl`+`~`: Tilde accent dead key (ãñõ)
+- `Ctrl`+`;`: Dieresis dead key (äëïöü)
+- `Ctrl`+`Shift`+`6`: Circumflex dead key (âêîôû)
+- `Ctrl`+`Shift`+`'`: Toggle smart quotes (“”)
 - `Ctrl`+`Shift`+`Alt`+`!`: Insert ¡
 - `Ctrl`+`Shift`+`Alt`+`?`: Insert ¿
 - `Ctrl`+`Alt`+`E`: Insert €
