@@ -67,3 +67,5 @@
 - `Ctrl`+`+`: Increase font size
 - `Ctrl`+`-`: Decrease font size
 - `Ctrl`+`0`: Reset font size
+
+[More shortcuts](https://devblogs.microsoft.com/math-in-office/richedit-hot-keys/)
