@@ -18,6 +18,7 @@ The Settings dialog can be opened by choosing "ChromaFiler Settings" in the menu
   - *Show hidden files, folders, and drives*
   - *Hide extensions for known file types*
   - *Use check boxes to select items*
+  - *Single-click to open*
 
 ## Text Editor
 
