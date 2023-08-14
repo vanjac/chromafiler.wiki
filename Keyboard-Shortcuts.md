@@ -63,6 +63,7 @@
 - `Ctrl`+`H`: Replace
 - `Tab` or `Ctrl`+`I`: Indent selection
 - `Shift`+`Tab` or `Ctrl`+`Shift`+`I`: Unindent selection
+- `Insert`: Toggle overwrite mode
 - `Ctrl`+`Shift`+`W`: Toggle word-wrap
 - `Ctrl`+`+`: Increase font size
 - `Ctrl`+`-`: Decrease font size
