@@ -1,4 +1,4 @@
-![Files being previewed in ChromaFiler](https://user-images.githubusercontent.com/8228102/181701812-ec331c86-9b69-4ea8-b491-cffbdb062343.gif)
+[[/tutorial3.webp|Files being previewed in ChromaFiler]]
 
 Selecting a file in ChromaFiler opens a preview window to the right. Normally this is a static thumbnail image, but you can install *preview handlers* to expand this functionality and preview other types of content without opening a separate application.
 
