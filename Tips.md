@@ -20,7 +20,8 @@ Windows has some useful [special folders](https://en.wikipedia.org/wiki/Special_
 - `shell:History`: Recent files, organized by date
 - `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}` (Windows 10+): Quick Access / Home
 - Control Panels:
-  - `shell:::{7B81BE6A-CE2B-4676-A29E-EB907A5126C5}`: Programs and Features (uninstall)
+  - `shell:ChangeRemoveProgramsFolder`: Programs and Features
+  - `shell:ConnectionsFolder`: Network Connections
   - `shell:::{A8A91A66-3A7D-4424-8D24-04E180695C7A}`: Devices and Printers
 
 ## Search
