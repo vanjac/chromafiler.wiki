@@ -8,7 +8,7 @@ Various tricks that don't fit in other pages:
   - Make a copy of the ChromaFiler shortcut and rename to "New Scratch File"
   - Right click this new shortcut and open Properties. At the end of the text in the "Target" box, add a space and type ` /scratch`. You can also optionally change the icon of the shortcut.
   - Apply your settings. You should now find "New Scratch File" in your Start menu.
-- Add the ChromaFiler install directory to the [PATH environment variable](https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows) to launch it anywhere from a command line.
+- Add the ChromaFiler install directory to the [PATH environment variable](https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows) to launch it anywhere from a command line. Use `chromafiler .` to open the current working directory.
 - If you have ChromaFiler [[installed as your default file browser|Settings#default-browser]], you can type any folder path into the Windows *Run* dialog (`Win`+`R`) to open it in ChromaFiler.
 
 ## Special Folders
@@ -19,6 +19,9 @@ Windows has some useful [special folders](https://en.wikipedia.org/wiki/Special_
 - `shell:Recent`: List of recently opened files
 - `shell:History`: Recent files, organized by date
 - `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}` (Windows 10+): Quick Access / Home
+- Control Panels:
+  - `shell:::{7B81BE6A-CE2B-4676-A29E-EB907A5126C5}`: Programs and Features (uninstall)
+  - `shell:::{A8A91A66-3A7D-4424-8D24-04E180695C7A}`: Devices and Printers
 
 ## Search
 
