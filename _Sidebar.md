@@ -7,9 +7,9 @@
 ## Manual
 - [[Parts of a window]]
 - [[Proxy Icon]]
-- [[Tray]]
-- [[Text Editor]]
 - [[Preview Handlers]]
+- [[Text Editor]]
+- [[Tray]]
 - [[Tips]]
 
 ## Reference
