@@ -1,8 +1,8 @@
-# Start here
+## Start here
 - [[Installation]]
 - [[Tutorial]]
 
-# Manual
+## Manual
 - [[Parts of a window]]
 - [[Proxy Icon]]
 - [[Tray]]
@@ -10,9 +10,9 @@
 - [[Preview Handlers]]
 - [[Tips]]
 
-# Reference
+## Reference
 - [[Settings]]
 - [[Keyboard Shortcuts]]
 
-# Developers
+## Developers
 - [[Extension Development]]
