@@ -1,5 +1,5 @@
 # Start here
-- [[Installation]
+- [[Installation]]
 - [[Tutorial]]
 
 # Manual
