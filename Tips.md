@@ -3,11 +3,6 @@ Various tricks that don't fit in other pages:
 ## Shortcuts
 
 - Middle-click or shift-click the ChromaFiler icon in your taskbar to open a new window
-- You can also pin the [[New Scratch File|Text-Editor#scratch-files]] task to your Start menu or taskbar, as a convenient shortcut for opening a new text file:
-  - Find ChromaFiler in the Start menu, right click and choose "Open file location"
-  - Make a copy of the ChromaFiler shortcut and rename to "New Scratch File"
-  - Right click this new shortcut and open Properties. At the end of the text in the "Target" box, add a space and type ` /scratch`. You can also optionally change the icon of the shortcut.
-  - Apply your settings. You should now find "New Scratch File" in your Start menu.
 - Add the ChromaFiler install directory to the [PATH environment variable](https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows) to launch it anywhere from a command line. Use `chromafiler .` to open the current working directory.
 - If you have ChromaFiler [[installed as your default file browser|Settings#default-browser]], you can type any folder path into the Windows *Run* dialog (`Win`+`R`) to open it in ChromaFiler.
 
