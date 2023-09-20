@@ -6,10 +6,11 @@ ChromaFiler is still in development, so be sure to [[check for updates|Settings#
 
 ## Installation options
 
-![The "Choose Components" screen of the installer](https://user-images.githubusercontent.com/8228102/192127650-072a4a26-cf76-4e81-8ea9-c87fe845c4c9.png)
+![The "Choose Components" screen of the installer](https://github.com/vanjac/chromafiler/assets/8228102/396b0f79-e23b-4c0c-924b-aed461edcfeb)
 
+- **ChromaText:** Add shortcuts to the built-in text editor "ChromaText". The text editor is always available as part of ChromaFiler -- this option allows it to be installed as a separate application.
 - **Start Menu Shortcut:** Add a shortcut to the Start Menu to launch ChromaFiler.
-- **Add to Open With menu:** This will add ChromaFiler as an option in the "Open with" menu for all file types (you may need to pick "Choose another app" to find it). This can be useful for setting text files to open in the ChromaFiler [[text editor]] by default.
+- **Add to Open With menu:** This will add ChromaFiler/ChromaText as an option in the "Open with" menu for all file types (you may need to pick "Choose another app" to find it). This can be useful for setting text files to open in the [[text editor]] by default.
 - **Add to folder context menu:** With this option checked, when you right click a folder in Windows File Explorer you will see an option to "Open in ChromaFiler." This feature is also required if you want to use ChromaFiler as your [[default file browser|Settings#default-browser]].
 
 ![A folder context menu including the "Open in ChromaFiler" option](https://user-images.githubusercontent.com/8228102/201656572-3580c4b4-40c5-4089-b39d-8893d8879e4c.png)
