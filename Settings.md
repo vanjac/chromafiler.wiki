@@ -24,12 +24,11 @@ The Settings dialog can be opened by choosing "ChromaFiler Settings" in the menu
 
 These settings apply to the built-in [[text editor]].
 
-![The "Text Editor" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/509e7b05-5f8f-4cae-ae16-c0b8783f0a1b)
+![The "Text Editor" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/a0da7058-4b35-4450-a0b3-09d21898e366)
 
 - **Enable text editor:** All files that would normally be previewed as plain text files will be opened with the text editor. This also includes files without extensions. To configure which file types are opened by the text editor, see [[Preview Handlers|Preview-Handlers#change-preview-handler-associations]].
 - **Auto-indent:** When enabled, whitespace at the start of lines is preserved when you press Enter
 - **Font:** Adjust the text font, size, and style
-- **Word wrap:** Wrap lines at the edges, avoiding horizontal scrolling
 - **Tabs:** Adjust the width of tabs (default 4 spaces)
 - **Save format:** These settings control the encoding of text files, for compatibility between programs and operating systems. It's recommended to leave them at the default.
   - When **Auto-detect** is checked, the text editor will default to saving files with the same encoding / line endings as they were opened with, and use the specified settings only for new files. When Auto-detect is unchecked, files will always be saved with the specified encoding / line endings, no matter their original format.
@@ -57,7 +56,7 @@ These settings apply to the [[Tray]] window.
 
 ## Update/About
 
-![The "About" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/5fdb9646-fa8f-4d2f-90e1-1a8da7301067)
+![The "About" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/cdee6ce9-16bc-43a9-a8f2-172d13e8ea10)
 
 - **Help / Website / Donate:** These are just links to web pages, clicking them will open your web browser
 - **Check for updates:** If an updated version is available, you will be taken to a web page to download the installer.
