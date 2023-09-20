@@ -20,7 +20,7 @@ I'm not a fan of open/save boxes as a UI concept, and part of my goal in impleme
 
 When you [[install ChromaFiler|Installation]], you have the option to install "ChromaText" as a separate shortcut. The text editor is always available within ChromaFiler, but selecting this option will make it behave as its own application, with a separate icon in the taskbar, separate entry in the "Open With" dialog, etc. This can be useful if you want to use ChromaText as a Notepad replacement. It's still a part of ChromaFiler, and you can still click the [[parent button|Parts of a window]] to get to the containing folder.
 
-If you set any file format to always open with ChromaText, that format will always be displayed using the text editor in ChromaFiler.
+If you set any file format to always open with ChromaText, that format will always be displayed using the text editor in ChromaFiler. Alternatively, you can configure the [[preview handler|preview handlers]] associations for file types.
 
 ## Scratch files
 
