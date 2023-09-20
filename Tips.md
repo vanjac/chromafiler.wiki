@@ -26,3 +26,9 @@ ChromaFiler can view saved "Search Results" folders. These are special folders w
 ## Right-click drag
 
 Currently [[proxy icons|proxy icon]] don't support right-click drags. This can occasionally be a useful operation, for example to extract a zip file to a specific destination. As a workaround, you can begin a drag with the left mouse button, then switch to the right in the middle of the drag. While holding the left button, press the right and then release the left. When you let go of the right button at the destination, you will get a menu of options for moving the file, beyond what's available with the standard modifier keys.
+
+## Command line switches
+
+- `/text` Open the specified file with the [[text editor]]. If no file is specified, open a new [[scratch file|text editor#scratch-files]].
+- `/tray` Open the [[tray]]. Opening multiple trays at once could cause issues!
+- `/embedding`: Start ChromaFiler in the background without opening a window. You probably won't ever need this.
