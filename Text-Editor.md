@@ -22,6 +22,6 @@ I'm not a fan of open/save boxes as a UI concept, and part of my goal in impleme
 
 ## Scratch files
 
-When you [[install ChromaFiler|Installation]], you have the option to install a separate shortcut in your Start Menu to "ChromaText." Opening this shortcut will create and open an empty text file on your Desktop named "scratch.txt" ([[configurable|Settings#text-editor]]). You can then rename and move this file as described above. This is the easiest way to launch the text editor without an existing file. If a scratch file is closed without saving any changes, it will be automatically deleted.
+When you [[install ChromaFiler|Installation]], you have the option to install a separate shortcut in your Start Menu for "ChromaText." Opening this shortcut will create and open an empty text file on your Desktop named "scratch.txt" ([[configurable|Settings#text-editor]]). You can then rename and move this file as described above. This is the easiest way to launch the text editor without an existing file. If a scratch file is closed without saving any changes, it will be automatically deleted.
 
 If ChromaText is already running, **shift-click** or **middle-click** its icon in the taskbar to open a new scratch file.
