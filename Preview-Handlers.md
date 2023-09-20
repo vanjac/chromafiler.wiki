@@ -13,4 +13,4 @@ Preview Handlers are a type of Windows extension that come included with some so
 
 Using the [Preview Handler Association Editor](https://docs.microsoft.com/en-us/archive/blogs/toub/preview-handler-association-editor) utility ([archived download](https://web.archive.org/web/20190126083948/https://msdnshared.blob.core.windows.net/media/MSDNBlogsFS/prod.evol.blogs.msdn.com/CommunityServer.Components.PostAttachments/00/01/28/65/88/PreviewHandlerEditor.zip)), you can choose which preview handler is associated with each file type. For example, audio/video previews will typically only appear for files that are set to open with Windows Media Player, but you can use the Editor to associate any file type with the "Windows Media Player Rich Preview Handler", allowing you to play audio/video directly in ChromaFiler.
 
-The ChromaFiler [[text editor]] will open any file that is associated with the "Windows TXT Previewer." This can also be configured using the editor.
+The ChromaFiler will show the [[text editor]] for any file that is associated with the "Windows TXT Previewer" (or set to open with ChromaText). This can also be configured using the editor.
