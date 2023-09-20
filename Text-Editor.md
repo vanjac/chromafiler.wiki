@@ -5,7 +5,7 @@ ChromaFiler includes a built-in text editor (called "ChromaText") allowing for q
 
 Most editing features can be accessed through the menu in the toolbar (<img src="https://docs.microsoft.com/en-us/windows/apps/design/style/images/segoe-mdl/e712.png" width="16px" height="16px">) or by [[keyboard shortcuts|Keyboard-Shortcuts#text-editor-shortcuts]]. For the most part it functions very similarly to Notepad. Differences are covered below.
 
-To configure which file types are opened by the text editor, see [[Preview Handlers|Preview-Handlers#change-preview-handler-associations]].
+You can set any text format to open with ChromaText by default. For more information, see [[Preview Handlers|Preview-Handlers#change-preview-handler-associations]].
 
 ## Additional features
 
