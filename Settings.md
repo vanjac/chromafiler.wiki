@@ -59,5 +59,5 @@ These settings apply to the [[Tray]] window.
 ![The "About" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/cdee6ce9-16bc-43a9-a8f2-172d13e8ea10)
 
 - **Help / Website / Donate:** These are just links to web pages, clicking them will open your web browser
-- **Check for updates:** If an updated version is available, you will be taken to a web page to download the installer.
+- **Check for update:** If an updated version is available, you will be taken to a web page to download the installer.
 - **Automatically check for updates weekly:** ChromaFiler will notify you if it finds an update available online
