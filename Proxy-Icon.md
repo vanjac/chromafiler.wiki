@@ -4,7 +4,7 @@ The icons in the header of each window serve more than just decorative purpose. 
 
 ## Actions on proxies
 
-- **Double-click** the proxy to open the file with the default application.
+- **Double-click** the proxy to open the file with the default application. (If the default application is ChromaFiler, nothing will happen, it's already open!)
 - Click the **dropdown arrow** (or press F10) to display a context menu
 
   ![A file context menu displaying below the proxy icon](https://user-images.githubusercontent.com/8228102/232916844-9ed63f0e-9976-4faf-bb21-5e8b8d75fd47.png)
