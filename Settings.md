@@ -2,7 +2,7 @@ The Settings dialog can be opened by choosing "ChromaFiler Settings" in the menu
 
 ## General
 
-![The "General" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/55797dfe-77b2-48df-92c0-2b0bb030dea8)
+![The "General" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/f71c2f30-e67f-4b2b-808a-a3a60c063099)
 
 - **Starting folder:** The folder that appears when first launching ChromaFiler, or when you middle-click / shift-click the taskbar icon. You can select any folder with a file browser or choose one of the [special folders](https://en.wikipedia.org/wiki/Special_folder) in the dropdown, which have special syntax:
   - `shell:Desktop`: Desktop folder
@@ -11,6 +11,7 @@ The Settings dialog can be opened by choosing "ChromaFiler Settings" in the menu
   - `shell:Recent`: Recent Items
   - `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}`: Quick access / Home (Windows 10+)
 - **Default window sizes:** The default window dimensions for folders and files, given as *width x height* in pixels. If you resize a particular folder window, it will remember its size and will not be affected by this setting.
+- **Open selection delay:** Adjust the delay time after selecting an item in a folder before the window is shown.
 - **Show info text:** Enable the [[info text|Parts of a window]] at the top of the window
 - **Show toolbar:** Enable the [[toolbar buttons|Parts of a window]] at the top of the window
 - **Use Preview Handlers:** Use installed [[Preview Handler|Preview Handlers]] extensions to display previews for files (eg. PDFs)
@@ -39,10 +40,11 @@ These settings apply to the built-in [[text editor]].
 
 These settings apply to the [[Tray]] window.
 
-![The "Tray" page of the Settings dialog](https://user-images.githubusercontent.com/8228102/192128087-003e92cc-5fc3-4a4d-af7a-be0263d53639.png)
+![The "Tray" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/e494b188-cbb7-4eb6-8ce3-28ca7529996c)
 
 - **Show tray:** Check this to open the tray, using the currently selected folder path
 - **Open tray on startup:** Open the tray when you log in (it may take some time)
+- **Enable Win+Alt+C hotkey to focus tray:** When enabled, you can use this [[keyboard shortcut|Keyboard-Shortcuts]] at any time to focus the Tray window.
 - **Tray folder:** The folder displayed in the tray. Similar to the [[Starting folder|Settings#General]] setting you can choose from a set of special folders in the dropdown, or browse for your own.
 - **Tray direction:** Which side of the tray should windows appear when an item is selected
 - **Reset tray position:** Move the tray back to the primary monitor
