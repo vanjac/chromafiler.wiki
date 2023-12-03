@@ -15,6 +15,7 @@ Windows has some useful [special folders](https://en.wikipedia.org/wiki/Special_
 - `shell:Recent`: List of recently opened files
 - `shell:History`: Recent files, organized by date
 - `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}` (Windows 10+): Quick Access / Home
+- `shell:::{E88865EA-0E1C-4E20-9AA6-EDCD0212C87C}` (Windows 11): Gallery
 - Control Panels:
   - `shell:ChangeRemoveProgramsFolder`: Programs and Features
   - `shell:ConnectionsFolder`: Network Connections
