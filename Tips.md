@@ -3,8 +3,9 @@ Various tricks that don't fit in other pages:
 ## Shortcuts
 
 - Middle-click or shift-click the ChromaFiler icon in your taskbar to open a new window
+- Use the Windows *Run* dialog (`Win`+`R`) to open any folder in ChromaFiler by typing `chromafiler ` followed by the path.
+  - If you have ChromaFiler [[installed as your default file browser|Settings#default-browser]], you only need to enter the folder path.
 - Add the ChromaFiler install directory to the [PATH environment variable](https://www.wikihow.com/Change-the-PATH-Environment-Variable-on-Windows) to launch it anywhere from a command line. Use `chromafiler .` to open the current working directory.
-- If you have ChromaFiler [[installed as your default file browser|Settings#default-browser]], you can type any folder path into the Windows *Run* dialog (`Win`+`R`) to open it in ChromaFiler.
 
 ## Special Folders
 
