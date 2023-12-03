@@ -10,7 +10,7 @@
 - `F1`: Open the [[wiki|Home]] in a web browser
 
 #### Global shortcuts
-- `Win`+`Alt`+`C`: Press at any time to focus the [[Tray]]
+- `Win`+`Alt`+`C`: Press at any time to focus the [[Tray]] (can be disabled in [[Settings|Settings#tray]])
 
 #### [[Proxy operations|Proxy icon]]:
 - `F10`: Open context menu
