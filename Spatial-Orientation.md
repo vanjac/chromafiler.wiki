@@ -1,4 +1,4 @@
-In a [spatial file manager](https://en.wikipedia.org/wiki/Spatial_file_manager) (such as the classic Mac OS Finder), there is a one-to-one relationship between windows, icons, and files -- they are all conceptually the same "object". Files and folders are given "physical" properties, preserving the position of both their icon and window, and allowing the user to easily recognize them by their spatial characteristics (and avoid keeping track of file paths).
+In a [spatial file manager](https://en.wikipedia.org/wiki/Spatial_file_manager) (such as the classic Mac OS Finder), there is a one-to-one relationship between windows, icons, and files -- they are all conceptually the same "object". Files and folders are given "physical" properties, preserving the position of both their icon and window, and allowing the user to easily recognize them by their spatial characteristics (and avoid keeping track of abstract relationships like file paths).
 
 ChromaFiler is not strictly spatial, since it's possible to open multiple windows for the same file/folder. However it still attempts to have a stronger link between files, icons, and windows compared to other browsers:
 
