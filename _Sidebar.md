@@ -10,6 +10,7 @@
 - [[Preview Handlers]]
 - [[Text Editor]]
 - [[Tray]]
+- [[Spatial Orientation]]
 - [[Tips]]
 
 ## Reference
