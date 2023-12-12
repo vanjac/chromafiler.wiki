@@ -6,6 +6,7 @@ ChromaFiler is not strictly spatial, since it's possible to open multiple window
 - When files are moved or renamed, any windows displaying the file will be automatically updated to the new location.
 - When a file is deleted, any windows displaying the file will be closed immediately
 - Windows remember their position and size, and restore it the next time the same file is opened (this is not perfectly reliable at the moment)
+- Each folder remembers its view settings
 - When auto-arrange is turned off in a folder, you can position icons freely just like on the desktop and they will remember their positions.
 - Files can be manipulated by proxy using the [[proxy icon]] in the window header, exactly like the icon in the parent folder.
 
