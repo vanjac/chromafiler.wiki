@@ -26,7 +26,7 @@ When you detach a window from its parent, it gains a left-arrow icon in its corn
 
 [[/tutorial6.webp|Building a chain to the left by clicking the parent buttons]]
 
-Every ChromaFiler window contains an embedded instance of Windows File Explorer. This means it supports most the same [[keyboard shortcuts]] and actions: you can right-click, drag-and-drop, and cut-and-paste files just as in File Explorer.
+Every ChromaFiler window contains an embedded instance of the File Explorer "shell view". This means it supports most the same [[keyboard shortcuts]] and actions: you can right-click, drag-and-drop, and cut-and-paste files just as in File Explorer.
 
 Next, check out these pages to learn about more advanced features of ChromaFiler:
 - [[Parts of a window]]
