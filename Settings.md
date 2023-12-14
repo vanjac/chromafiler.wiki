@@ -2,7 +2,7 @@ The Settings dialog can be opened by choosing "ChromaFiler Settings" in the menu
 
 ## General
 
-![The "General" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/f71c2f30-e67f-4b2b-808a-a3a60c063099)
+![The "General" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/a89569fa-f504-4555-b677-91c70abaa568)
 
 - **Starting folder:** The folder that appears when first launching ChromaFiler, or when you middle-click / shift-click the taskbar icon. You can select any folder with a file browser or choose one of the [special folders](https://en.wikipedia.org/wiki/Special_folder) in the dropdown, which have special syntax:
   - `shell:Desktop`: Desktop folder
