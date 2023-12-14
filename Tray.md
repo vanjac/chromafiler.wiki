@@ -12,4 +12,3 @@ To adjust the size of the tray icons, hold Ctrl and scroll with the mouse wheel.
 - If the tray ever disappears behind the taskbar, it should reappear when you click any open window or the Desktop. This is a [bug](https://github.com/vanjac/chromafiler/issues/98).
 - If files don't appear when you drag them to the tray, try pressing F5 to refresh.
 - If you've set the tray to open at startup, it may take a few seconds to show up. It might help to turn off some other startup apps in Windows Settings that you're not using, like Microsoft Edge or OneDrive.
-- The first time you open the Tray, there may be a scroll bar that does not disappear. If you encounter this try closing and reopening the Tray.
