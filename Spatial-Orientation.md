@@ -2,7 +2,7 @@ In a [spatial file manager](https://en.wikipedia.org/wiki/Spatial_file_manager) 
 
 ChromaFiler is not strictly spatial, since it's possible to open multiple windows for the same file/folder. However it still attempts to have a stronger link between files, icons, and windows compared to other browsers:
 
-- A ChromaFiler window always displays the same file/folder. A child folder will always open in a new window, either attached to the right (single-click) or floating (double-click, when set as [[default browser|settings#default-browser]])
+- A ChromaFiler window always displays the same file/folder. A child folder will always open in a new window, either attached to the right (single-click) or floating (double-click, when set as [[default browser|Settings#default-browser]])
 - When files are moved or renamed, any windows displaying the file will be automatically updated to the new location.
 - When a file is deleted, any windows displaying the file will be closed immediately
 - Windows remember their position and size, and restore it the next time the same file is opened (this is not perfectly reliable at the moment)
