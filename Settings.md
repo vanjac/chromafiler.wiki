@@ -45,7 +45,7 @@ These settings apply to the [[Tray]] window.
 - **Show tray:** Check this to open the tray, using the currently selected folder path
 - **Open tray on startup:** Open the tray when you log in (it may take some time)
 - **Enable Win+Alt+C hotkey to focus tray:** When enabled, you can use this [[keyboard shortcut|Keyboard-Shortcuts]] at any time to focus the Tray window.
-- **Tray folder:** The folder displayed in the tray. Similar to the [[Starting folder|Settings#General]] setting you can choose from a set of special folders in the dropdown, or browse for your own.
+- **Tray folder:** The folder displayed in the tray. Similar to the [[Starting folder|Settings#general]] setting you can choose from a set of special folders in the dropdown, or browse for your own.
 - **Tray direction:** Which side of the tray should windows appear when an item is selected
 - **Reset tray position:** Move the tray back to the primary monitor
 
