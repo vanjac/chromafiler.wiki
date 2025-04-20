@@ -1,6 +1,6 @@
 The icons in the header of each window serve more than just decorative purpose. They can be manipulated just like any icon in a folder, allowing you to move, rename, and delete files in-place. This is a concept borrowed from MacOS -- [the icon is a "proxy" for the actual file](https://arstechnica.com/gadgets/2003/04/finder/5/#copland).
 
-See also: [[Spatial Orientation]]
+See also: [[Spatial Orientation|Spatial-Orientation]]
 
 ![Proxy icon highlighted in a ChromaFiler window](https://user-images.githubusercontent.com/8228102/232916311-61f8788c-bd59-42a0-8cdf-b11db25ccf69.png)
 
