@@ -8,7 +8,7 @@ Most editing features can be accessed through the menu in the toolbar (<img src=
 - **Auto-indent:** When you press Enter on a line starting with some amount of whitespace, that whitespace will be carried over to the next line.
 - **Indent selection:** With multiple lines selected, press Tab to add a tab character to the start of each line, and Shift+Tab to remove a tab from the start of each line.
 - **Line select:** Press Ctrl+L to expand your selection to the entire line(s), allowing quick operations on lines.
-- **Adjustable tab width:** See [[Settings|Settings#Text-Editor]]
+- **Adjustable tab width:** See [[Settings|Settings#text-editor]]
 
 ## Open/Save
 
