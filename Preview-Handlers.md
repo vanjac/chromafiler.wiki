@@ -1,4 +1,4 @@
-![Example of preview handlers](tutorial3.webp|width=428px)
+<p><img src="tutorial3.webp" alt="Example of preview handlers" width="428px"></p>
 
 Selecting a file in ChromaFiler opens a preview window to the right. Normally this is a static thumbnail image, but you can install *preview handlers* to expand this functionality and preview other types of content without opening a separate application.
 
