@@ -12,9 +12,9 @@ The Settings dialog can be opened by choosing "ChromaFiler Settings" in the menu
   - `shell:::{679f85cb-0220-4080-b29b-5540cc05aab6}`: Quick access / Home (Windows 10+)
 - **Default window sizes:** The default window dimensions for folders and files, given as *width x height* in pixels. If you resize a particular folder window, it will remember its size and will not be affected by this setting.
 - **Open selection delay:** Adjust the delay time after selecting an item in a folder before the window is shown.
-- **Show info text:** Enable the [[info text|Parts of a window]] at the top of the window
-- **Show toolbar:** Enable the [[toolbar buttons|Parts of a window]] at the top of the window
-- **Use Preview Handlers:** Use installed [[Preview Handler|Preview Handlers]] extensions to display previews for files (eg. PDFs)
+- **Show info text:** Enable the [[info text|Parts-of-a-window]] at the top of the window
+- **Show toolbar:** Enable the [[toolbar buttons|Parts-of-a-window]] at the top of the window
+- **Use Preview Handlers:** Use installed [[Preview Handler|Preview-Handlers]] extensions to display previews for files (eg. PDFs)
 - **File Explorer options:** Open the File Explorer Options control panel. Some of these options also affect ChromaFiler windows, for example:
   - *Show hidden files, folders, and drives*
   - *Hide extensions for known file types*
@@ -23,7 +23,7 @@ The Settings dialog can be opened by choosing "ChromaFiler Settings" in the menu
 
 ## Text Editor
 
-These settings apply to the built-in [[text editor]].
+These settings apply to the built-in [[text editor|Text-Editor]].
 
 ![The "Text Editor" page of the Settings dialog](https://github.com/vanjac/chromafiler/assets/8228102/a0da7058-4b35-4450-a0b3-09d21898e366)
 
