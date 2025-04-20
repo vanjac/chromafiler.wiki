@@ -8,11 +8,11 @@ Selecting a different folder will replace this window. You can continue selectin
 
 ![Building a chain of ChromaFiler windows](tutorial2.webp)
 
-Select a file to preview its contents. ChromaFiler can display images, [[text files|Text Editor]], PDFs, and any other document with an installed [[preview handler|Installation#preview-handlers]].
+Select a file to preview its contents. ChromaFiler can display images, [[text files|Text Editor]], PDFs, and any other document with an installed [[preview handler|Preview-Handlers]].
 
 ![Files being previewed in ChromaFiler](tutorial3.webp)
 
-ChromaFiler also supports [[keyboard navigation|Keyboard shortcuts]]. Use the up/down arrows to select items in the current window, and Tab/Shift-Tab to navigate between windows.
+ChromaFiler also supports [[keyboard navigation|Keyboard-Shortcuts]]. Use the up/down arrows to select items in the current window, and Tab/Shift-Tab to navigate between windows.
 
 If you drag the left-most window, all windows to the right will stay attached. You can also resize any window, and the other windows will remain glued to its edge. Each folder remembers its window size and view mode.
 
@@ -26,10 +26,10 @@ When you detach a window from its parent, it gains a left-arrow icon in its corn
 
 ![Building a chain to the left by clicking the parent buttons](tutorial6.webp)
 
-Every ChromaFiler window contains an embedded instance of the same folder view used in File Explorer. This means it supports most the same [[keyboard shortcuts]] and actions: you can right-click, drag-and-drop, and cut-and-paste files just as in File Explorer.
+Every ChromaFiler window contains an embedded instance of the same folder view used in File Explorer. This means it supports most the same [[keyboard shortcuts|Keyboard-Shortcuts]] and actions: you can right-click, drag-and-drop, and cut-and-paste files just as in File Explorer.
 
 Next, check out these pages to learn about more advanced features of ChromaFiler:
-- [[Parts of a window]]
-- [[Proxy Icon]]
+- [[Parts of a window|Parts-of-a-window]]
+- [[Proxy Icon|Proxy-Icon]]
 - [[Tray]]
-- [[Text Editor]]
+- [[Text Editor|Text-Editor]]
