@@ -33,6 +33,6 @@ Currently [[proxy icons|Proxy-Icon]] don't support right-click drags. This can o
 
 These can be used when starting ChromaFiler from the command line.
 
-- `/text` Open the specified file with the [[Text-Editor]]. If no file is specified, open a new [[scratch file|Text-Editor#scratch-files]].
+- `/text` Open the specified file with the [[text editor|Text-Editor]]. If no file is specified, open a new [[scratch file|Text-Editor#scratch-files]].
 - `/tray` Open the [[tray|Tray]]. Opening multiple trays at once could cause issues!
 - `/embedding`: Start ChromaFiler in the background without opening a window. You probably won't ever need this.
