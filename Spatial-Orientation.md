@@ -8,6 +8,6 @@ ChromaFiler is not strictly spatial, since it's possible to open multiple window
 - Windows remember their position and size, and restore it the next time the same file is opened (this is not perfectly reliable at the moment)
 - Each folder remembers its view settings
 - When auto-arrange is turned off in a folder, you can position icons freely just like on the desktop and they will remember their positions.
-- Files can be manipulated by proxy using the [[proxy icon]] in the window header, exactly like the icon in the parent folder.
+- Files can be manipulated by proxy using the [[proxy icon|Proxy-Icon]] in the window header, exactly like the icon in the parent folder.
 
 ChromaFiler is designed to be a useful hybrid of Spatial and Miller Column approaches, which means it currently breaks some of the rules of both. I am still experimenting with this design.
