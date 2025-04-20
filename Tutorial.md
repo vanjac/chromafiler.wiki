@@ -2,7 +2,7 @@ See [[Installation]] for information on setting up ChromaFiler.
 
 ChromaFiler opens to your Desktop by default. Select any folder in a ChromaFiler window to display its contents in a new window to the right.
 
-![Selecting folders in a ChromaFiler window](../tutorial1.webp)
+![Selecting folders in a ChromaFiler window](tutorial1.webp)
 
 Selecting a different folder will replace this window. You can continue selecting items to build a chain of windows expanding to the right.
 
