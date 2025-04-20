@@ -8,7 +8,7 @@ Selecting a different folder will replace this window. You can continue selectin
 
 ![Building a chain of ChromaFiler windows](tutorial2.webp)
 
-Select a file to preview its contents. ChromaFiler can display images, [[text files|Text Editor]], PDFs, and any other document with an installed [[preview handler|Preview-Handlers]].
+Select a file to preview its contents. ChromaFiler can display images, [[text files|Text-Editor]], PDFs, and any other document with an installed [[preview handler|Preview-Handlers]].
 
 ![Files being previewed in ChromaFiler](tutorial3.webp)
 
