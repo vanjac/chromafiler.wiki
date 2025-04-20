@@ -12,7 +12,7 @@
 #### Global shortcuts
 - `Win`+`Alt`+`C`: Press at any time to focus the [[Tray]] (can be disabled in [[Settings|Settings#tray]])
 
-#### [[Proxy operations|Proxy icon]]:
+#### [[Proxy operations|Proxy-Icon]]:
 - `F10`: Open context menu
 - `Shift`+`F2`: Rename
 - `Ctrl`+`Shift`+`D`: Delete
@@ -51,7 +51,7 @@
 - `Shift`+`F6`: Focus files in details view
 - `Ctrl`+`Numpad +`: Resize details columns to fit content
 
-## [[Text editor]] shortcuts
+## [[Text editor|Text-Editor]] shortcuts
 
 - `Ctrl`+`Z`/`Y`: Undo/Redo
 - `Ctrl`+`S`: Save
